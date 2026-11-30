@@ -237,6 +237,18 @@ tr <- est_of("trophic_estimates.csv", "Trophic level", "Trophic_Level")
 p_tr <- orchard_panel(tr, pts_of(tr, "Trophic_Level", es_t), intersect(TROPH_LV, tr$level))
 save_fig(p_tr, "Fig6_trophic_level", h = 90)
 
+# ------------------------------------------------------------------ Figure 7: body size
+# (a) all strata; (b) soil & litter fauna only, so macrofauna are compared with
+# micro- and mesofauna from the same strata (R/06_body_size.R)
+es_b <- es |> classify_body_size() |> filter(Body_size %in% BODY_SIZE_LV)
+bs <- est_of("body_size_estimates.csv", "Body size", "Body_size") |> filter(!grepl(" - ", term))
+p_bs <- orchard_panel(bs, pts_of(bs, "Body_size", es_b), intersect(BODY_SIZE_LV, bs$level))
+bs_soil <- est_of("body_size_estimates.csv", "Body size (soil & litter only)", "Body_size") |> filter(!grepl(" - ", term))
+es_bs <- es_b |> filter(Stratum %in% c("Ground & litter-dwelling", "Below-ground"))
+p_bs_soil <- orchard_panel(bs_soil, pts_of(bs_soil, "Body_size", es_bs), intersect(BODY_SIZE_LV, bs_soil$level))
+fig7 <- (p_bs / p_bs_soil) + plot_annotation(tag_levels = "a")
+save_fig(fig7, "Fig7_body_size", h = 110)
+
 # ------------------------------------------------------------------ Figure S1: biome
 bi <- read.csv(paste0(TAB, "biome_estimates.csv")) |> mutate(level = sub("^Biome", "", term))
 p_bi <- orchard_panel(bi, pts_of(bi, "Biome"), sort(unique(bi$level)))
