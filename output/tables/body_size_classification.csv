@@ -1,0 +1,579 @@
+"excel_row","Study_ID","Response_group","Order","Common_name","Taxon_group","Stratum","Size_class_original","Body_size","Body_size_rule","Body_size_changed"
+2,"#1515","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+3,"#1515","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+4,"#1515","Abundance","Orthoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+5,"#1515","Abundance","Orthoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+6,"#1515","Abundance","Hymenoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+7,"#1515","Abundance","Hymenoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+8,"#1515","Abundance","Diptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+9,"#1515","Abundance","Diptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+10,"#2758","Abundance","Stylommatophora","Snails","gastropod","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+11,"#2758","Abundance","Stylommatophora","Snails","gastropod","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+12,"#2201","Abundance","Lepidoptera","Butterfly","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+13,"#2201","Abundance","Lepidoptera","Butterfly","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+14,"#2201","Abundance","Lepidoptera","Butterfly","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+15,"#1662","Abundance","Nematoda","Nematodes","Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+16,"#1662","Abundance","Enchytraeida","Enchytraeids","Enchytraeida","Below-ground","Microinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+17,"#1662","Abundance","Nematoda","Nematodes","Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+18,"#1662","Abundance","Enchytraeida","Enchytraeids","Enchytraeida","Below-ground","Microinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+19,"#1393","Abundance","Orthoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+20,"#1393","Abundance","Orthoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+21,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+22,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+23,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+24,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+25,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+26,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+27,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+28,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+29,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+30,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+31,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+32,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+33,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+34,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+35,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+36,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+37,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+38,"#1355","Abundance","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+39,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+40,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+41,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+42,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+43,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+44,"#1355","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+45,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+46,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+47,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+48,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+49,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+50,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+51,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+52,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+53,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+54,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+55,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+56,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+57,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+58,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+59,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+60,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+61,"#1123","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+62,"#1013","Abundance","Nematoda","Nematodes","Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+63,"#1013","Abundance","Nematoda","Nematodes","Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+64,"#1013","Abundance","Nematoda","Nematodes","Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+65,"#1013","Abundance","Nematoda","Nematodes","Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+66,"#1013","Abundance","Nematoda","Nematodes","Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+67,"#1013","Richness","Nematoda","Nematodes","Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+68,"#1013","Diversity","Nematoda","Nematodes","Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+69,"#1289","Richness","Orthoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+70,"#1289","Richness","Orthoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+71,"#1289","Abundance","Orthoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+72,"#1289","Abundance","Orthoptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+73,"#1157","Abundance","Hemiptera","Leaf hoppers","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+74,"#1157","Abundance","Hemiptera","Leaf hoppers","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+75,"#1157","Abundance","Hemiptera","Leaf hoppers","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+76,"#1157","Abundance","Hemiptera","Leaf hoppers","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+77,"#1157","Abundance","Hemiptera","Leaf hoppers","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+78,"#1157","Abundance","Hemiptera","Leaf hoppers","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+79,"#1021","Abundance","Sarcoptiformes","Oribatid mites","Arachnida (mite)","Below-ground","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+80,"#1022","Abundance","Sarcoptiformes","Oribatid mites","Arachnida (mite)","Below-ground","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+81,"#1603","Richness","Coleoptera","Ground beetle","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+82,"#1603","Richness","Araneae","Spider","Arachnida","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+83,"#1603","Richness","Hemiptera","Plant Hopper","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+84,"#1603","Richness","Coleoptera","Ground beetle","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+85,"#1603","Richness","Araneae","Spider","Arachnida","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+86,"#1603","Richness","Hemiptera","Plant Hopper","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+87,"#1603","Abundance","Coleoptera","Ground beetle","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+88,"#1603","Abundance","Araneae","Spider","Arachnida","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+89,"#1603","Abundance","Hemiptera","Plant Hopper","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+90,"#1603","Abundance","Coleoptera","Ground beetle","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+91,"#1603","Abundance","Araneae","Spider","Arachnida","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+92,"#1603","Abundance","Hemiptera","Plant Hopper","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+93,"#2127","Abundance","Diptera","Flies","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+94,"#2127","Abundance","Diptera","Flies","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+95,"#2127","Abundance","Hymenoptera","Wasp","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+96,"#2347","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+97,"#2347","Richness","Coleoptera","Ground beetles","Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+98,"#1078","Abundance","Orthoptera","Grasshopper","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+99,"#1508","Richness","Multiple","Mixed insect community","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+100,"#1508","Abundance","Multiple","Mixed insect community","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+101,"#1508","Richness","Multiple","Mixed insect community","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+102,"#1508","Abundance","Multiple","Mixed insect community","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+103,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+104,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+105,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+106,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+107,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+108,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+109,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+110,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+111,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+112,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+113,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+114,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+115,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+116,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+117,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+118,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+119,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+120,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+121,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+122,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+123,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+124,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+125,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+126,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+127,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+128,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+129,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+130,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+131,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+132,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+133,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+134,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+135,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+136,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+137,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+138,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+139,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+140,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+141,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+142,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+143,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+144,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+145,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+146,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+147,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+148,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+149,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+150,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+151,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+152,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+153,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+154,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+155,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+156,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+157,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+158,"#1097","Abundance","Multiple","Mixed arthropod community","Insecta and arachinid","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+159,"#1312","Abundance","Orthoptera","Grasshopper","Insect",NA,"Macroinvertebrates","Macrofauna","taxon: order",FALSE
+160,"#1796","Richness","Gastropoda","Molluscs (snails/slugs)","Molluscs","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+161,"#1796","Abundance","Gastropoda","Molluscs (snails/slugs)","Molluscs","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+168,"#1470","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+169,"#1470","Richness",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+170,"#1470","Diversity",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+171,"#1470","Abundance","Araneae","Spider","Araneae","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+172,"#1470","Richness","Araneae","Spider","Araneae","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+173,"#1470","Diversity","Araneae","Spider","Araneae","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+174,"#1318","Richness",NA,NA,"Insecta + Arachnida","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+175,"#1318","Richness",NA,NA,"Insecta + Arachnida","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+176,"#2492","Abundance","Crassiclitellata","Anecic","Oligochaeta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+177,"#2492","Abundance","Crassiclitellata","Endogeic","Oligochaeta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+178,"#2492","Abundance","Crassiclitellata","Epigeic","Oligochaeta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+179,"#2492","Abundance","Crassiclitellata","Epi-endogeic","Oligochaeta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+180,"#1532","Abundance","Lepidoptera","Butterflies","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+181,"#1532","Abundance","Lepidoptera","Butterflies","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+182,"#1532","Richness","Lepidoptera","Butterflies","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+183,"#1532","Richness","Lepidoptera","Butterflies","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+184,"#1684","Abundance","Lepidoptera","Moth","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+185,"#1684","Richness","Lepidoptera","Moth","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+186,"#1875","Richness","Hemiptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+187,"#1875","Richness","Hemiptera",NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+188,"#1708","Abundance","Hemiptera","Aphid","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+189,"#1708","Abundance","Coleoptera","Lady-beetle","Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+190,"#1825","Abundance",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+191,"#1193","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+192,"#1193","Abundance","Coleoptera",NA,"Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+193,"#1349","Abundance","Coleoptera",NA,"Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+194,"#1349","Abundance","Coleoptera",NA,"Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+195,"#1349","Abundance","Coleoptera",NA,"Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+196,"#1349","Abundance","Coleoptera",NA,"Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+198,"#1349","Richness","Coleoptera",NA,"Insect","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+199,"#1520","Abundance",NA,NA,"Insecta + Arachnida","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+200,"#1520","Abundance",NA,NA,"Insecta + Arachnida","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+201,"#1520","Abundance",NA,NA,"Insecta + Arachnida","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+202,"#1520","Diversity",NA,NA,"Insecta + Arachnida","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+203,"#1520","Diversity",NA,NA,"Insecta + Arachnida","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+204,"#1585","Richness",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+205,"#1585","Richness",NA,NA,"Insect","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+206,"#2078","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+207,"#3069","Abundance","Lepidoptera","Caterpillar","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+208,"#3069","Abundance","Lepidoptera","Caterpillar","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+209,"#1068","Abundance","Nematoda",NA,"Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+210,"#1068","Abundance","Nematoda",NA,"Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+211,"#1068","Abundance","Nematoda",NA,"Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+212,"#1068","Abundance","Nematoda",NA,"Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+213,"#1068","Richness","Nematoda",NA,"Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+214,"#1068","Diversity","Nematoda",NA,"Nematoda","Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+215,"#1690","Abundance",NA,NA,"Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+216,"#1690","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+217,"#1690","Richness",NA,NA,"Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+218,"#1624","Richness",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+219,"#1624","Richness",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+220,"#1624","Richness",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+221,"#1624","Diversity",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+222,"#1624","Diversity",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+223,"#1624","Diversity",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+224,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+225,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+226,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+227,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+228,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+229,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+230,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+231,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+232,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+233,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+234,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+235,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+236,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+237,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+238,"#1624","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+239,"#1485","Richness",NA,NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+240,"#1485","Abundance",NA,NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+241,"#1485","Diversity",NA,NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+242,"#1485","Richness",NA,NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+243,"#1485","Abundance",NA,NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+244,"#1485","Diversity",NA,NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+245,"#1687","Richness","Lepidoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+246,"#1687","Abundance","Lepidoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+247,"#1801","Abundance","Orthoptera","Grasshopper","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+248,"#1801","Richness","Orthoptera","Grasshopper","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+254,"#1423","Abundance","Orthoptera","Grasshoppers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+255,"#1505","Abundance","Hymenoptera","Ant",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+256,"#1505","Abundance","Hymenoptera","Ant",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+257,"#1505","Abundance","Hymenoptera","Ant",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+258,"#1505","Abundance","Coleoptera","Beetles",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+259,"#1505","Abundance","Coleoptera","Beetles",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+260,"#1505","Abundance","Coleoptera","Beetles",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+261,"#1505","Abundance","Araneae","Spiders",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+262,"#1505","Abundance","Araneae","Spiders",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+263,"#1505","Abundance","Araneae","Spiders",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+264,"#1505","Abundance","Acari","Mites",NA,"Ground & litter-dwelling","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+265,"#1505","Abundance","Acari","Mites",NA,"Ground & litter-dwelling","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+266,"#1505","Abundance","Acari","Mites",NA,"Ground & litter-dwelling","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+267,"#1505","Abundance","Isopoda","Woodlice",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+268,"#1505","Abundance","Isopoda","Woodlice",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+269,"#1505","Abundance","Isopoda","Woodlice",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+270,"#1505","Abundance",NA,"Bristletails",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+271,"#1505","Abundance",NA,"Bristletails",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+272,"#1505","Abundance",NA,"Bristletails",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+273,"#1505","Richness","Hymenoptera","Ant",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+274,"#1505","Richness","Hymenoptera","Ant",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+275,"#1505","Richness","Hymenoptera","Ant",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+276,"#1505","Richness","Hymenoptera","Ant",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+277,"#1505","Richness","Hymenoptera","Ant",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+278,"#1505","Richness","Hymenoptera","Ant",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+279,"#1505","Richness","Coleoptera","Beetles",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+280,"#1505","Richness","Coleoptera","Beetles",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+281,"#1505","Richness","Coleoptera","Beetles",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+282,"#1505","Richness","Coleoptera","Beetles",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+283,"#1505","Richness","Coleoptera","Beetles",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+284,"#1505","Richness","Coleoptera","Beetles",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+285,"#1788","Richness","Gastropoda",NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+286,"#1788","Richness","Gastropoda",NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+287,"#1788","Abundance","Gastropoda",NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+288,"#1788","Abundance","Gastropoda",NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+289,"#1154","Richness","Nematoda",NA,NA,"Below-ground","Macroinvertebrates","Microfauna","taxon: nematodes",TRUE
+290,"#1154","Richness","Nematoda",NA,NA,"Below-ground","Macroinvertebrates","Microfauna","taxon: nematodes",TRUE
+291,"#1154","Richness","Nematoda",NA,NA,"Below-ground","Macroinvertebrates","Microfauna","taxon: nematodes",TRUE
+292,"#1154","Diversity","Nematoda",NA,NA,"Below-ground","Macroinvertebrates","Microfauna","taxon: nematodes",TRUE
+293,"#1154","Diversity","Nematoda",NA,NA,"Below-ground","Macroinvertebrates","Microfauna","taxon: nematodes",TRUE
+294,"#1154","Diversity","Nematoda",NA,NA,"Below-ground","Macroinvertebrates","Microfauna","taxon: nematodes",TRUE
+295,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+296,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+297,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+298,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+299,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+300,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+301,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+302,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+303,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+304,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+305,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+306,"#1154","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+307,"#1180","Richness",NA,NA,"Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Mixed","mixed: arthropod total from Tullgren/Winkler extraction",TRUE
+308,"#1180","Richness",NA,NA,"Arthropoda","Below-ground","Macroinvertebrates","Mixed","mixed: arthropod total from Tullgren/Winkler extraction",TRUE
+309,"#1180","Abundance",NA,NA,"Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Mixed","mixed: arthropod total from Tullgren/Winkler extraction",TRUE
+310,"#1180","Abundance",NA,NA,"Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Mixed","mixed: arthropod total from Tullgren/Winkler extraction",TRUE
+311,"#1180","Abundance",NA,NA,"Arthropoda","Below-ground","Macroinvertebrates","Mixed","mixed: arthropod total from Tullgren/Winkler extraction",TRUE
+312,"#1511","Richness","Collembola",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+313,"#1511","Richness","Collembola",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+314,"#1511","Richness","Collembola",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+315,"#1511","Richness","Entomobryomorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+316,"#1511","Richness","Entomobryomorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+317,"#1511","Richness","Entomobryomorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+318,"#1511","Richness","Poduromorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+319,"#1511","Richness","Poduromorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+320,"#1511","Richness","Poduromorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+321,"#1511","Abundance","Mesostigmata",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+322,"#1511","Abundance","Mesostigmata",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+323,"#1511","Abundance","Mesostigmata",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+324,"#1511","Richness","Collembola",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+325,"#1511","Richness","Collembola",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+326,"#1511","Richness","Collembola",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+327,"#1511","Richness","Entomobryomorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+328,"#1511","Richness","Entomobryomorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+329,"#1511","Richness","Entomobryomorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+330,"#1511","Richness","Poduromorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+331,"#1511","Richness","Poduromorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+332,"#1511","Richness","Poduromorpha",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+333,"#1511","Abundance","Mesostigmata",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+334,"#1511","Abundance","Mesostigmata",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+335,"#1511","Abundance","Mesostigmata",NA,"Arthropoda","Below-ground","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+336,"#1589","Abundance","Coleoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+337,"#1589","Abundance","Diptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+338,"#1589","Abundance","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+339,"#1589","Abundance","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+340,"#1589","Abundance","Hymenoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+341,"#1589","Abundance","Orthoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+342,"#1589","Richness","Coleoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+343,"#1589","Richness","Diptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+344,"#1589","Richness","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+345,"#1589","Richness","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+346,"#1589","Richness","Hymenoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+347,"#1589","Richness","Orthoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+348,"#1589","Diversity","Coleoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+349,"#1589","Diversity","Diptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+350,"#1589","Diversity","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+351,"#1589","Diversity","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+352,"#1589","Diversity","Hymenoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+353,"#1589","Diversity","Orthoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+354,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+355,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+356,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+357,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+358,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+359,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+360,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+361,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+362,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+363,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+364,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+365,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+366,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+367,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+368,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+369,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+370,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+371,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+372,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+373,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+374,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+375,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+376,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+377,"#1088","Abundance",NA,NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+378,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+379,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+380,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+381,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+382,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+383,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+384,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+385,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+386,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+387,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+388,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+389,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+390,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+391,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+392,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+393,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+394,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+395,"#1088","Abundance",NA,NA,NA,"Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+396,"#1863","Abundance","Coleoptera","Leaf beetle","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+397,"#2176","Abundance","Stylommatophora","Snail","Molluscs","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+398,"#2176","Abundance","Stylommatophora","Snail","Molluscs","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+399,"#2176","Abundance","Stylommatophora","Snail","Molluscs","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+400,"#2176","Abundance","Stylommatophora","Snail","Molluscs","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+401,"#2176","Abundance","Lepidoptera","Caterpillar","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+402,"#2176","Abundance","Lepidoptera","Caterpillar","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+403,"#2176","Abundance","Orthoptera","Grasshopper","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+404,"#2176","Abundance","Orthoptera","Grasshopper","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+405,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+406,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+407,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+408,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+409,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+410,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+411,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+412,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+413,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+414,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+415,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+416,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+417,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+418,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+419,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+420,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+421,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+422,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+423,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+424,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+425,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+426,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+427,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+428,"#1103","Abundance","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+429,"#1103","Richness","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+430,"#1103","Richness","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+431,"#1103","Richness","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+432,"#1103","Richness","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+433,"#1103","Richness","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+434,"#1103","Richness","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+435,"#1103","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+436,"#1103","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+437,"#1103","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+438,"#1103","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+439,"#1103","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+440,"#1103","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+441,"#1490","Abundance","Lepidoptera; Hymenoptera (Symphyta)",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+442,"#1048","Diversity",NA,NA,"Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+443,"#1048","Diversity",NA,NA,"Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+444,"#1048","Abundance","Acari","Mites","Arthropoda","Ground & litter-dwelling","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+445,"#1048","Abundance","Acari","Mites","Arthropoda","Ground & litter-dwelling","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+446,"#1048","Abundance","Araneae","Spiders","Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+447,"#1048","Abundance","Araneae","Spiders","Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+448,"#1028","Abundance","Acari","Mites","Arthropoda","Below-ground","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+449,"#1028","Abundance","Acari","Mites","Arthropoda","Below-ground","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+450,"#1028","Abundance","Acari","Mites","Arthropoda","Below-ground","Mesofauna","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+451,"#2091","Abundance",NA,NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+452,"#2091","Abundance",NA,NA,"Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+453,"#2091","Abundance",NA,NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+454,"#2091","Abundance",NA,NA,"Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+455,"#2091","Abundance",NA,NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+456,"#2091","Abundance",NA,NA,"Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+457,"#2394","Abundance","Araneae",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+458,"#2394","Abundance","Araneae",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+459,"#2394","Abundance","Araneae",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+460,"#2394","Abundance","Araneae",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+461,"#2394","Abundance","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+462,"#2394","Abundance","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+463,"#2394","Abundance","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+464,"#2394","Abundance","Hemiptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+465,"#2394","Abundance","Coleoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+466,"#2394","Abundance","Coleoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+467,"#2394","Abundance","Coleoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+468,"#2394","Abundance","Coleoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+469,"#2394","Abundance","Diptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+470,"#2394","Abundance","Diptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+471,"#2394","Abundance","Diptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+472,"#2394","Abundance","Diptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+473,"#2394","Abundance","Lepidoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+474,"#2394","Abundance","Lepidoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+475,"#2394","Abundance","Lepidoptera",NA,"Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+476,"#2394","Abundance","Diptera","Cranefly","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+477,"#2394","Abundance","Diptera","Cranefly","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+478,"#2394","Abundance","Diptera","Cranefly","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+479,"#1278","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+480,"#1278","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+481,"#1278","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+482,"#1278","Diversity","Nematoda","Nematodes",NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+483,"#1693","Abundance","Araneae","Web build spider",NA,"Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+484,"#1693","Richness","Araneae","Web build spider",NA,"Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+485,"#1693","Abundance",NA,"All insects","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: group (insects/spiders/molluscs/earthworms)",FALSE
+486,"#2189","Diversity","Orthoptera","Grasshopper",NA,"Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+487,"#2189","Diversity","Orthoptera","Grasshopper",NA,"Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+488,"#1609","Diversity",NA,NA,NA,"Ground & litter-dwelling","Mesofauna and macrofauna","Mixed","data column (taxon not recorded)",FALSE
+489,"#1609","Richness",NA,NA,NA,"Ground & litter-dwelling","Mesofauna and macrofauna","Mixed","data column (taxon not recorded)",FALSE
+492,"#3539","Abundance","Coleoptera","Beetles","Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+493,"#3539","Abundance","Orthoptera","Hoppers","Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+494,"#3539","Abundance","Hemiptera","Grasshopper","Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+495,"#1111","Abundance",NA,NA,"Arthropoda","Above-ground","Macroinvertebrates","Macrofauna","data column (taxon not recorded)",FALSE
+496,"#2027","Abundance","Isoptera","Subterranean termites","Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+497,"#2027","Richness","Isoptera","Subterranean termites","Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+498,"#1503","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+499,"#1503","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+500,"#1503","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+501,"#1503","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+502,"#2386","Abundance","Coleoptera","Stem borers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+503,"#2386","Abundance","Coleoptera","Stem borers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+504,"#2386","Abundance","Coleoptera","Stem borers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+505,"#2386","Abundance","Coleoptera","Stem borers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+506,"#2386","Abundance","Coleoptera","Stem borers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+507,"#2386","Abundance","Coleoptera","Stem borers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+508,"#2386","Abundance","Hemiptera","Seed predators","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+509,"#2386","Abundance","Hemiptera","Seed predators","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+510,"#2386","Abundance","Hemiptera","Seed predators","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+511,"#2386","Abundance","Hemiptera","Seed predators","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+512,"#2386","Abundance","Hemiptera","Seed predators","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+513,"#2386","Abundance","Hemiptera","Seed predators","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+514,"#2386","Abundance","Diptera","Sap suckers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+515,"#2386","Abundance","Diptera","Sap suckers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+516,"#2386","Abundance","Diptera","Sap suckers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+517,"#2386","Abundance","Diptera","Sap suckers","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+518,"#1045","Abundance","Isoptera","Termites","Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+519,"#1045","Abundance","Isoptera","Termites","Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+520,"#1213","Abundance","Araneae","Ground-dwelling spiders","Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+521,"#1213","Richness","Araneae","Ground-dwelling spiders","Arthropoda","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+522,"#2025_1","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+523,"#2025_1","Abundance","Nematoda",NA,NA,"Below-ground","Microinvertebrates","Microfauna","taxon: nematodes",FALSE
+524,"#2025_1","Abundance","Collembola",NA,"Arthropoda","Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+525,"#2025_1","Abundance","Collembola",NA,"Arthropoda","Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+526,"#2025_3","Abundance","Crassiclitellata",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+527,"#2025_3","Abundance","Enchytraeida",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",TRUE
+528,"#2025_3","Abundance","Collembola",NA,"Arthropoda","Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+529,"#2025_3","Abundance","Coleoptera",NA,"Insecta","Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+530,"#2025_3","Abundance","Sarcoptiformes",NA,"Arthropoda","Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+531,"#2025_3","Abundance","Mesostigmata",NA,"Arthropoda","Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+532,"#2025_4","Richness","Hymenoptera","Native bees","Insecta","Above-ground","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+533,"#2025_4","Abundance","Hymenoptera","Native bees",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+534,"#2025_4","Diversity","Hymenoptera","Native bees",NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+535,"#2026_1","Abundance","Coleoptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+536,"#2026_1","Abundance","Coleoptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+537,"#2026_1","Abundance","Coleoptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+538,"#2026_1","Abundance","Araneae",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+539,"#2026_1","Abundance","Araneae",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+540,"#2026_1","Abundance","Araneae",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+541,"#2026_1","Abundance","Hemiptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+542,"#2026_1","Abundance","Hemiptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+543,"#2026_1","Abundance","Hemiptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+544,"#2026_1","Abundance","Collembola",NA,NA,"Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+545,"#2026_1","Abundance","Collembola",NA,NA,"Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+546,"#2026_1","Abundance","Collembola",NA,NA,"Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+547,"#2026_1","Abundance","Diptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+548,"#2026_1","Abundance","Diptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+549,"#2026_1","Abundance","Diptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+550,"#2026_1","Abundance","Acari",NA,NA,"Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+551,"#2026_1","Abundance","Acari",NA,NA,"Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+552,"#2026_1","Abundance","Acari",NA,NA,"Ground & litter-dwelling","mesoinvertebrates","Mesofauna","taxon: mites/springtails/enchytraeids",FALSE
+553,"#2026_1","Abundance","Orthoptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+554,"#2026_1","Abundance","Orthoptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+555,"#2026_1","Abundance","Orthoptera",NA,NA,"Ground & litter-dwelling","Macroinvertebrates","Macrofauna","taxon: order",FALSE
+556,"#2026_2","Diversity",NA,NA,NA,"Ground & litter-dwelling","Macro and mesoinvertebrates","Mixed","data column (taxon not recorded)",FALSE
+557,"#2026_2","Diversity",NA,NA,NA,"Ground & litter-dwelling","Macro and mesoinvertebrates","Mixed","data column (taxon not recorded)",FALSE
+558,"#2026_2","Diversity",NA,NA,NA,"Ground & litter-dwelling","Macro and mesoinvertebrates","Mixed","data column (taxon not recorded)",FALSE
+559,"#2026_2","Diversity",NA,NA,NA,"Ground & litter-dwelling","Macro and mesoinvertebrates","Mixed","data column (taxon not recorded)",FALSE
+560,"#2026_2","Richness",NA,NA,NA,"Ground & litter-dwelling","Macro and mesoinvertebrates","Mixed","data column (taxon not recorded)",FALSE
+561,"#2026_2","Richness",NA,NA,NA,"Ground & litter-dwelling","Macro and mesoinvertebrates","Mixed","data column (taxon not recorded)",FALSE
+562,"#2026_2","Richness",NA,NA,NA,"Ground & litter-dwelling","Macro and mesoinvertebrates","Mixed","data column (taxon not recorded)",FALSE
+563,"#2026_2","Richness",NA,NA,NA,"Ground & litter-dwelling","Macro and mesoinvertebrates","Mixed","data column (taxon not recorded)",FALSE
+564,"#1810","Abundance","Gastropoda",NA,NA,"Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+565,"#1810","Abundance",NA,NA,"Arthropoda","Ground & litter-dwelling",NA,NA,"unclassified",FALSE
+566,"#1320","Richness","Hymenoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+567,"#1320","Richness","Hymenoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+568,"#1320","Richness","Hymenoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+569,"#1125","Richness","Coleoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+570,"#1125","Richness","Coleoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+571,"#1125","Richness","Coleoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+572,"#1125","Richness","Coleoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+573,"#1125","Richness","Hemiptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+574,"#1125","Richness","Hemiptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+575,"#1125","Richness","Araneae",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+576,"#1190","Abundance","Coleoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+577,"#1190","Abundance","Coleoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+578,"#1190","Diversity","Coleoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+579,"#1190","Diversity","Coleoptera",NA,"Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+580,"#1866","Abundance","Orthoptera","Crickets","Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+581,"#1866","Abundance","Orthoptera","Crickets","Insecta","Ground & litter-dwelling",NA,"Macrofauna","taxon: order",FALSE
+582,"#2025_2","Diversity","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+583,"#2025_2","Diversity","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+584,"#2025_2","Diversity","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+585,"#2025_2","Diversity","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+586,"#1209","Abundance","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+587,"#1209","Abundance","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+588,"#1209","Abundance","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+589,"#1209","Abundance","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+590,"#1209","Abundance","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+591,"#1209","Abundance","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+592,"#1209","Abundance","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE
+593,"#1209","Abundance","Nematoda",NA,NA,"Below-ground",NA,"Microfauna","taxon: nematodes",FALSE

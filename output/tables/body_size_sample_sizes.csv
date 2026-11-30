@@ -1,0 +1,20 @@
+"Response_group","Body_size","Stratum","k","n_studies"
+"Abundance","Macrofauna","Above-ground",190,37
+"Abundance","Macrofauna","Ground & litter-dwelling",131,23
+"Abundance","Macrofauna",NA,1,1
+"Abundance","Mesofauna","Ground & litter-dwelling",17,5
+"Abundance","Mesofauna","Below-ground",13,5
+"Abundance","Microfauna","Below-ground",61,8
+"Abundance","Mixed","Ground & litter-dwelling",2,1
+"Abundance","Mixed","Below-ground",1,1
+"Abundance","Unclassified","Ground & litter-dwelling",1,1
+"Diversity","Macrofauna","Above-ground",17,6
+"Diversity","Macrofauna","Ground & litter-dwelling",5,3
+"Diversity","Microfauna","Below-ground",19,6
+"Diversity","Mixed","Ground & litter-dwelling",5,2
+"Richness","Macrofauna","Above-ground",32,16
+"Richness","Macrofauna","Ground & litter-dwelling",47,12
+"Richness","Mesofauna","Below-ground",18,1
+"Richness","Microfauna","Below-ground",11,4
+"Richness","Mixed","Ground & litter-dwelling",6,3
+"Richness","Mixed","Below-ground",1,1

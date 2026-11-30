@@ -40,6 +40,9 @@ load_inverts <- function(path = DATA_FILE) {
     Family        = raw$Family,
     Common_name   = raw$`Common name`,
     Trophic_Level = raw$Trophic_Level,
+    Size_class_orig = raw[[which(names(raw) == "Trophic_Level") + 1]],   # unlabelled column after Trophic_Level
+    Taxon_group   = col_like(raw, "Group"),
+    Sampling_method = raw$Sampling_Method,
     Sampling_date = as.character(raw$Sampling_date),
     variation     = raw$variation,
     m_g = as.numeric(raw$Mean_Grazed),  se_g = as.numeric(raw$SD_or_SE_Grazed),  n_g = as.numeric(raw$n_Grazed),
@@ -163,6 +166,51 @@ keep_levels <- function(d, var, min_studies = MIN_STUDIES_PER_LEVEL) {
   out <- d |> filter(.data[[var]] %in% ok)
   out[[var]] <- droplevels(factor(out[[var]], levels = intersect(levels(factor(d[[var]])), as.character(ok))))
   out
+}
+
+# ------------------------------------------------------------------ body size
+# Invertebrate body-size class by taxon, following the body-width classes of
+# Swift, Heal & Anderson (1979): micro < 0.1 mm (nematodes), meso 0.1-2 mm
+# (mites, springtails, enchytraeids, proturans, diplurans), macro > 2 mm (insects,
+# spiders, earthworms, molluscs, woodlice, myriapods ...). The unlabelled size
+# column in the data is used only where the taxon does not decide the class.
+BODY_SIZE_LV <- c("Microfauna", "Mesofauna", "Macrofauna")
+MICRO_TAXA <- c("Nematoda")
+MESO_TAXA  <- c("Acari", "Sarcoptiformes", "Mesostigmata", "Trombidiformes", "Collembola",
+                "Entomobryomorpha", "Poduromorpha", "Symphypleona", "Enchytraeida", "Protura", "Diplura")
+MACRO_GROUPS <- c("Insect", "Insecta", "Arachnida", "Araneae", "Insecta + Arachnida",
+                  "Insecta and arachinid", "Molluscs", "gastropod", "Oligochaeta")
+# whole-arthropod totals from extraction methods that collect meso- and macrofauna together
+MIXED_METHOD <- "Tullgren|Winkler|Berlese"
+
+classify_body_size <- function(d) {
+  ord <- trimws(d$Order); grp <- trimws(d$Taxon_group); orig <- tolower(trimws(d$Size_class_orig))
+  orig_cls <- case_when(
+    grepl("and", orig) ~ "Mixed",
+    grepl("^micro", orig) ~ "Microfauna",
+    grepl("^meso", orig) ~ "Mesofauna",
+    grepl("^macro", orig) ~ "Macrofauna",
+    TRUE ~ NA_character_)
+  no_order <- is.na(ord) | ord == ""
+  d |> mutate(
+    Size_class_orig_std = orig_cls,
+    Body_size = case_when(
+      ord %in% MICRO_TAXA | grp %in% "Nematoda" ~ "Microfauna",
+      ord %in% MESO_TAXA  | grp %in% c("Enchytraeida", "Arachnida (mite)") ~ "Mesofauna",
+      !no_order ~ "Macrofauna",                              # any other named order (incl. "Multiple" insect/spider communities)
+      grp %in% MACRO_GROUPS | grepl("insect|bristletail", tolower(Common_name)) ~ "Macrofauna",
+      grp %in% "Arthropoda" & grepl(MIXED_METHOD, Sampling_method, ignore.case = TRUE) ~ "Mixed",
+      TRUE ~ orig_cls),
+    Body_size_rule = case_when(
+      ord %in% MICRO_TAXA | grp %in% "Nematoda" ~ "taxon: nematodes",
+      ord %in% MESO_TAXA  | grp %in% c("Enchytraeida", "Arachnida (mite)") ~ "taxon: mites/springtails/enchytraeids",
+      !no_order ~ "taxon: order",
+      grp %in% MACRO_GROUPS | grepl("insect|bristletail", tolower(Common_name)) ~ "taxon: group (insects/spiders/molluscs/earthworms)",
+      grp %in% "Arthropoda" & grepl(MIXED_METHOD, Sampling_method, ignore.case = TRUE) ~ "mixed: arthropod total from Tullgren/Winkler extraction",
+      !is.na(orig_cls) ~ "data column (taxon not recorded)",
+      TRUE ~ "unclassified"),
+    Body_size_changed = !is.na(Size_class_orig_std) & !is.na(Body_size) & Body_size != Size_class_orig_std
+  )
 }
 
 # ------------------------------------------------------------------ biome

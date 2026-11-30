@@ -1,0 +1,34 @@
+"analysis","response","term","estimate","ci_lb","ci_ub","p","robust_ci_lb","robust_ci_ub","robust_p","pct_change","pct_ci_lb","pct_ci_ub","k","n_studies","n_locations"
+"Body size","Abundance","Body_sizeMicrofauna",0.123,-0.205,0.451,0.462,-0.158,0.404,0.335,13.1,-18.5,57,61,8,8
+"Body size","Abundance","Body_sizeMesofauna",-0.175,-0.485,0.134,0.266,-0.406,0.055,0.114,-16.1,-38.4,14.4,30,10,8
+"Body size","Abundance","Body_sizeMacrofauna",0.179,0.037,0.321,0.0137,0.034,0.324,0.0177,19.6,3.8,37.9,322,55,37
+"Body size","Abundance","Microfauna - Macrofauna",-0.056,-0.411,0.299,0.755,-0.371,0.258,0.695,-5.5,-33.7,34.8,NA,NA,NA
+"Body size","Abundance","Mesofauna - Macrofauna",-0.355,-0.672,-0.037,0.0288,-0.595,-0.114,0.0103,-29.8,-48.9,-3.6,NA,NA,NA
+"Body size (soil & litter only)","Abundance","Body_sizeMicrofauna",0.127,-0.11,0.364,0.291,-0.137,0.392,0.289,13.6,-10.4,44,61,8,8
+"Body size (soil & litter only)","Abundance","Body_sizeMesofauna",-0.184,-0.435,0.068,0.152,-0.456,0.088,0.146,-16.8,-35.3,7,30,10,8
+"Body size (soil & litter only)","Abundance","Body_sizeMacrofauna",0.042,-0.12,0.204,0.611,-0.119,0.203,0.583,4.3,-11.3,22.6,131,23,19
+"Body size (soil & litter only)","Abundance","Microfauna - Macrofauna",0.085,-0.2,0.371,0.556,-0.206,0.377,0.532,8.9,-18.1,44.9,NA,NA,NA
+"Body size (soil & litter only)","Abundance","Mesofauna - Macrofauna",-0.226,-0.498,0.047,0.104,-0.478,0.027,0.0724,-20.2,-39.2,4.8,NA,NA,NA
+"Body size (original coding)","Abundance","Body_sizeMicrofauna",0.167,-0.191,0.525,0.359,-0.133,0.467,0.22,18.2,-17.3,69.1,55,7,7
+"Body size (original coding)","Abundance","Body_sizeMesofauna",-0.253,-0.604,0.099,0.158,-0.468,-0.037,0.0285,-22.3,-45.3,10.4,21,8,7
+"Body size (original coding)","Abundance","Body_sizeMacrofauna",0.178,0.036,0.32,0.0141,0.037,0.319,0.0162,19.5,3.7,37.6,327,54,36
+"Body size (original coding)","Abundance","Microfauna - Macrofauna",-0.011,-0.394,0.373,0.957,-0.335,0.314,0.942,-1,-32.6,45.2,NA,NA,NA
+"Body size (original coding)","Abundance","Mesofauna - Macrofauna",-0.43,-0.782,-0.079,0.0166,-0.661,-0.2,0.00409,-35,-54.3,-7.6,NA,NA,NA
+"Body size","Richness","Body_sizeMicrofauna",0.159,-0.079,0.398,0.183,-0.064,0.382,0.126,17.2,-7.6,48.8,11,4,4
+"Body size","Richness","Body_sizeMacrofauna",0.223,0.031,0.415,0.0244,0.029,0.417,0.0261,25,3.1,51.4,79,27,26
+"Body size","Richness","Microfauna - Macrofauna",-0.064,-0.23,0.102,0.439,-0.319,0.192,0.224,-6.2,-20.5,10.8,NA,NA,NA
+"Body size (soil & litter only)","Richness","Body_sizeMicrofauna",0.113,-0.178,0.404,0.42,-0.159,0.385,0.373,11.9,-16.3,49.8,11,4,4
+"Body size (soil & litter only)","Richness","Body_sizeMacrofauna",0.151,-0.123,0.425,0.257,-0.125,0.427,0.26,16.3,-11.6,53,47,12,12
+"Body size (soil & litter only)","Richness","Microfauna - Macrofauna",-0.038,-0.18,0.104,0.574,-0.146,0.07,0.15,-3.7,-16.5,11,NA,NA,NA
+"Body size (original coding)","Richness","Body_sizeMicrofauna",0.144,-0.051,0.338,0.141,-0.053,0.341,0.123,15.4,-4.9,40.2,8,3,3
+"Body size (original coding)","Richness","Body_sizeMacrofauna",0.159,0,0.319,0.0504,-0.002,0.321,0.0532,17.3,0,37.5,92,28,26
+"Body size (original coding)","Richness","Microfauna - Macrofauna",-0.016,-0.139,0.108,0.799,-0.426,0.394,0.741,-1.5,-13,11.4,NA,NA,NA
+"Body size","Diversity","Body_sizeMicrofauna",0.064,-0.414,0.541,0.777,-0.068,0.196,0.27,6.6,-33.9,71.8,19,6,6
+"Body size","Diversity","Body_sizeMacrofauna",0.139,-0.264,0.543,0.468,-0.405,0.684,0.571,15,-23.2,72,22,9,9
+"Body size","Diversity","Microfauna - Macrofauna",-0.076,-0.7,0.549,0.798,-0.606,0.455,0.76,-7.3,-50.4,73.2,NA,NA,NA
+"Body size (soil & litter only)","Diversity","Body_sizeMicrofauna",0.043,-0.042,0.128,0.274,-0.05,0.135,0.283,4.4,-4.1,13.6,19,6,6
+"Body size (soil & litter only)","Diversity","Body_sizeMacrofauna",0.016,-0.158,0.19,0.832,-0.474,0.506,0.877,1.6,-14.6,20.9,5,3,3
+"Body size (soil & litter only)","Diversity","Microfauna - Macrofauna",0.027,-0.167,0.22,0.755,-0.325,0.378,0.804,2.7,-15.4,24.6,NA,NA,NA
+"Body size (original coding)","Diversity","Body_sizeMicrofauna",0.006,-0.654,0.666,0.985,-0.102,0.114,0.875,0.6,-48,94.6,12,4,4
+"Body size (original coding)","Diversity","Body_sizeMacrofauna",0.146,-0.304,0.597,0.49,-0.404,0.697,0.557,15.7,-26.2,81.6,23,9,9
+"Body size (original coding)","Diversity","Microfauna - Macrofauna",-0.14,-0.94,0.659,0.706,-0.731,0.45,0.582,-13.1,-60.9,93.2,NA,NA,NA
