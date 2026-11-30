@@ -2,7 +2,9 @@
 
 Effects of excluding grazers on invertebrate abundance, richness and diversity,
 and whether these depend on stratum, grazer size, grazer origin (native vs
-domestic), time since exclusion, invertebrate trophic level, invertebrate body size and biome.
+domestic), time since exclusion, invertebrate trophic level, invertebrate body size and biome. Also tests whether
+invertebrate responses track plant above-ground biomass responses in studies
+that measured both.
 
 ## Files
 
@@ -15,21 +17,25 @@ domestic), time since exclusion, invertebrate trophic level, invertebrate body s
 | `scripts/00_make_v2.py` | Builds v2 from the original (`python3 scripts/00_make_v2.py`, needs `openpyxl`) |
 | `R/00_functions.R` | Shared helpers: effect sizes, covariance matrix, model fitting, plots |
 | `R/01_invertebrate_models.R` | Overall effect + all moderator analyses + sensitivity checks |
+| `R/02_plant_biomass_link.R` | Invertebrate lnRR vs plant above-ground biomass lnRR: study-level Pearson correlation + multilevel meta-regression (overall, abundance, richness) |
 | `R/03_trophic_level.R` | Effect by invertebrate trophic level |
 | `R/04_biome.R` | Effect by biome |
-| `R/06_body_size.R` | Effect by invertebrate body size (micro- / meso- / macrofauna), with soil-only and original-coding checks |
-| `R/05_figures.R` | All publication figures (PDF + 600 dpi PNG, 183 mm wide) from the model tables |
+| `R/06_time_by_stratum.R` | Time since exclusion x stratum interaction: omnibus test, slope per stratum, pairwise slope contrasts |
+| `R/07_body_size.R` | Effect by invertebrate body size (micro- / meso- / macrofauna), with soil-only and original-coding checks |
+| `R/05_figures.R` | All publication figures (600 dpi PNG, 183 mm wide) from the model tables |
 | `docs/Methods_Results.docx` | Draft Methods and Results with tables and figures (`docs/build_methods_results.js` builds it) |
 | `output/tables/` | CSV outputs (effect sizes, estimates, moderator tests, heterogeneity) |
-| `output/figures/` | Fig1 site map; Fig2 overall + grazer origin; Fig3 heterogeneity (variance partition, prediction intervals, % explained by moderators); Fig4 stratum + grazer size; Fig5 time since exclusion; Fig6 trophic level; Fig7 body size (all strata, and soil & litter only); FigS1 biome; FigS2 funnel plots |
+| `output/figures/` | Fig1 site map; Fig2 overall + grazer origin; Fig3 heterogeneity (variance partition, prediction intervals, % explained by moderators); Fig4 stratum + grazer size; Fig5 time since exclusion; Fig6 trophic level; Fig7 plant biomass link; FigS1 biome; FigS2 funnel plots; FigS3 time since exclusion by stratum; FigS4 body size (all strata, and soil & litter only) |
 
 Run from the repo root:
 
 ```sh
 Rscript R/01_invertebrate_models.R   # ~10 min (leave-one-study-out refits)
+Rscript R/02_plant_biomass_link.R    # ~10 s
 Rscript R/03_trophic_level.R         # ~30 s
 Rscript R/04_biome.R
-Rscript R/06_body_size.R             # ~1 min
+Rscript R/06_time_by_stratum.R       # ~10 s; run before R/05
+Rscript R/07_body_size.R             # ~1 min; run before R/05
 Rscript R/05_figures.R               # needs patchwork, sf, maps, ragg
 ```
 
@@ -79,14 +85,12 @@ as a share of fixed + random variance).
 | Time since exclusion | ln(years + 1), where years = last sampling year - exclusion year, or the stated duration. Ranges use the midpoint; open-ended values (">40 years") use the bound. Every sampling year is kept as its own effect size |
 
 | Trophic level (`R/03`) | Cleaned `Trophic_Level` labels used as they are (no merging into broader guilds). Rows with a blank, "Total" or "Herbivore/detritivore" trophic level are excluded |
-| Body size (`R/06`) | Assigned from the taxon using the body-width classes of Swift, Heal & Anderson (1979): Microfauna = nematodes; Mesofauna = mites (Acari, Sarcoptiformes, Mesostigmata), springtails (Collembola, Entomobryomorpha, Poduromorpha) and enchytraeids; Macrofauna = all other named taxa (insects, spiders, earthworms, molluscs, woodlice). The unlabelled size column after `Trophic_Level` is used only when no taxon is recorded (38 rows where it conflicts with the taxon were reassigned, e.g. #1511 springtails/mites and #1154 nematodes coded "Macroinvertebrates", #1662 enchytraeids coded "Microinvertebrates"). Rows spanning size classes ("Macro and mesoinvertebrates" #2026_2, "Mesofauna and macrofauna" #1609, #1180 arthropod totals from Tullgren/Winkler extraction) are excluded. Row-by-row assignment in `body_size_classification.csv`. Because micro- and mesofauna occur only in soil and litter, the model is re-run on soil & litter rows only (with a stratum-adjusted test), and with the size column as entered |
+| Body size (`R/07`) | Assigned from the taxon using the body-width classes of Swift, Heal & Anderson (1979): Microfauna = nematodes; Mesofauna = mites (Acari, Sarcoptiformes, Mesostigmata), springtails (Collembola, Entomobryomorpha, Poduromorpha) and enchytraeids; Macrofauna = all other named taxa (insects, spiders, earthworms, molluscs, woodlice). The unlabelled size column after `Trophic_Level` is used only when no taxon is recorded (38 rows where it conflicts with the taxon were reassigned, e.g. #1511 springtails/mites and #1154 nematodes coded "Macroinvertebrates", #1662 enchytraeids coded "Microinvertebrates"). Rows spanning size classes ("Macro and mesoinvertebrates" #2026_2, "Mesofauna and macrofauna" #1609, #1180 arthropod totals from Tullgren/Winkler extraction) are excluded. Row-by-row assignment in `body_size_classification.csv`. Because micro- and mesofauna occur only in soil and litter, the model is re-run on soil & litter rows only (with a stratum-adjusted test), and with the size column as entered. Outputs: `body_size_estimates.csv` (level estimates and contrasts with macrofauna), `body_size_tests.csv`, `body_size_sample_sizes.csv` |
 | Biome (`R/04`) | RESOLVE Ecoregions 2017 biome (Dinerstein et al. 2017; the layer served on ArcGIS Online as "Biomes") at each site, by point-in-polygon; sites just off a polygon edge take the nearest ecoregion within 25 km. 13 studies without coordinates were placed from their site description (`coord_source = manual`; #1609 and #1825 are ambiguous). RESOLVE biomes describe potential natural vegetation, so many grazed grasslands fall in forest biomes |
 
 Levels with fewer than 3 studies are dropped from that moderator's model.
 The omnibus F-test for "do levels differ?" is in `moderator_tests.csv`.
-Trophic-level outputs are in `trophic_estimates.csv` and `trophic_tests.csv`; body-size outputs in
-`body_size_estimates.csv` (level estimates and contrasts with macrofauna), `body_size_tests.csv` and
-`body_size_sample_sizes.csv` (k and studies by size class x stratum). The CR2 robust omnibus test cannot be computed when
+Trophic-level outputs are in `trophic_estimates.csv` and `trophic_tests.csv`. The CR2 robust omnibus test cannot be computed when
 a model has many levels relative to the number of locations; it is reported as NA.
 
 **Sensitivity / bias.** Design (exclosure vs natural grazed-vs-ungrazed);
@@ -123,7 +127,7 @@ See the `Cleaning_log` sheet for the full list. In summary:
   decomposers), Bacterivore, Fungivore, Algivore (nematode feeding groups), Omnivore,
   Parasitoid, Pollinator, Scavenger, Herbivore/detritivore, Total. Blank trophic level set
   to Predator for spiders.
-- Order is used only by `classify_body_size()` (`R/06_body_size.R`). Trophic_Level is used only by `R/03_trophic_level.R`.
+- Order is used only by `classify_body_size()` (`R/07_body_size.R`). Trophic_Level is used only by `R/03_trophic_level.R`.
   Remaining taxonomic queries (e.g. #1097 "Total" rows, mismatched common names) are flagged
   at the bottom of `Cleaning_log`.
 

@@ -1,6 +1,6 @@
 # Does the effect of grazer exclusion differ among invertebrate body-size classes
 # (microfauna, mesofauna, macrofauna)?
-# Run from the repo root:  Rscript R/06_body_size.R
+# Run from the repo root:  Rscript R/07_body_size.R
 #
 # Same effect size and multilevel model as R/01 and R/03 (location / study /
 # effect size, t-tests with containment df, CR2 robust results alongside).

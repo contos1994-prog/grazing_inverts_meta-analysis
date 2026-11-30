@@ -1,7 +1,7 @@
 # Publication figures. Run after R/01-R/04:  Rscript R/05_figures.R
 #
 # Reads the model tables in output/tables and the effect sizes, and writes each
-# figure as vector PDF and 600 dpi PNG to output/figures. Sized for a
+# figure as a 600 dpi PNG to output/figures. Sized for a
 # double-column width of 183 mm. Orchard-style panels show individual effect
 # sizes (point size = precision), the model estimate and its 95% CI.
 
@@ -15,6 +15,7 @@ FONT <- "Liberation Sans"            # metric-compatible with Arial / Helvetica
 RESP_COL <- c(Abundance = "#0072B2", Richness = "#D55E00", Diversity = "#009E73")   # Okabe-Ito
 ORIGIN_COL <- c(Native = "#E69F00", Domestic = "#56B4E9", Mixed = "#999999")
 TAB <- "output/tables/"
+fmt_p <- function(p) ifelse(p < 0.001, "< 0.001", paste("=", formatC(p, digits = 2, format = "f")))
 
 theme_pub <- function() {
   theme_classic(base_size = 7, base_family = FONT) +
@@ -31,11 +32,9 @@ theme_pub <- function() {
 }
 
 save_fig <- function(p, name, w = 183, h = 120) {
-  ggsave(file.path("output/figures", paste0(name, ".pdf")), p, width = w, height = h, units = "mm",
-         device = cairo_pdf, bg = "white")
   ggsave(file.path("output/figures", paste0(name, ".png")), p, width = w, height = h, units = "mm",
          dpi = 600, device = ragg::agg_png, bg = "white")
-  message("wrote output/figures/", name, ".pdf/.png")
+  message("wrote output/figures/", name, ".png")
 }
 
 # % change on the top axis; breaks chosen so labels never crowd (>= 15% of the lnRR range apart)
@@ -94,39 +93,77 @@ orchard_panel <- function(est, pts, levels, col_by = "response", cols = RESP_COL
   g
 }
 
-# ------------------------------------------------------------------ Figure 1: map
+# ------------------------------------------------------------------ Figure 1: map + studies per continent
+# Grazer origin is grouped as Native vs Non-native (domestic and invasive grazers);
+# a study / site excluding both, or coded "Mixed", is "Mixed".
 sites <- read.csv("data/study_biomes.csv")
-site_k <- es |> mutate(lat_key = round(Latitude, 5), lon_key = round(Longitude, 5)) |>
-  count(Study_ID, lat_key, lon_key, name = "k")
-origin_site <- es |> mutate(lat_key = round(Latitude, 5), lon_key = round(Longitude, 5)) |>
-  group_by(Study_ID, lat_key, lon_key) |>
-  summarise(origin = { o <- unique(na.omit(Herbivore_origin)); o <- o[o %in% c("Native", "Domestic")]
-                       if (length(o) == 1) o else "Mixed" }, .groups = "drop")
+ORIGIN_LEVELS <- c("Native", "Non-native", "Mixed")
+ORIGIN_FIG1_COL <- setNames(unname(ORIGIN_COL), ORIGIN_LEVELS)
+combine_origin <- function(o) {
+  o <- unique(na.omit(o))
+  if (length(o) == 1 && o %in% c("Native", "Non-native")) o else "Mixed"
+}
+# country (as entered) -> continent; Greenland is placed in North America
+CONTINENT_OF <- function(country) {
+  dplyr::case_when(
+    grepl("^(USA|United States|Mexico|Canada|Greenland)", country)                    ~ "North America",
+    grepl("^(Argentina|Brazil|Chile|Uruguay|Peru|Bolivia|Colombia|Ecuador)", country) ~ "South America",
+    grepl("^(Kenya|South Africa|Mozambique|Tanzania|Namibia|Botswana|Zimbabwe|Ethiopia|Uganda)", country) ~ "Africa",
+    grepl("^(China|India|Japan|Mongolia|Iran|Israel|Nepal|Pakistan|Kazakhstan)", country) ~ "Asia",
+    grepl("^(Australia|New Zealand)", country)                                         ~ "Oceania",
+    grepl("^(Switzerland|Netherlands|UK|Spain|Hungary|Romania|Germany|Finland|Finlad|Greece|Portugal|Sweden|Norway|France|Italy|Austria|Denmark|Ireland|Poland|Czech|Belgium|Estonia)",
+          country)                                                                     ~ "Europe",
+    TRUE ~ NA_character_)
+}
+es_o <- es |> mutate(lat_key = round(Latitude, 5), lon_key = round(Longitude, 5),
+                     origin2 = dplyr::recode(Herbivore_origin, Domestic = "Non-native", Invasive = "Non-native"),
+                     Continent = CONTINENT_OF(Country))
+if (anyNA(es_o$Continent)) stop("No continent for country: ",
+                                paste(unique(es_o$Country[is.na(es_o$Continent)]), collapse = ", "))
+
+origin_site <- es_o |> group_by(Study_ID, lat_key, lon_key) |>
+  summarise(origin = combine_origin(origin2), .groups = "drop")
 map_pts <- sites |> mutate(lat_key = round(Latitude_decimal, 5), lon_key = round(Longitude_decimal, 5)) |>
-  inner_join(site_k, by = c("Study_ID", "lat_key", "lon_key")) |>
-  left_join(origin_site, by = c("Study_ID", "lat_key", "lon_key")) |>
+  inner_join(origin_site, by = c("Study_ID", "lat_key", "lon_key")) |>
   group_by(query_lat, query_lon) |>
-  summarise(k = sum(k), n_studies = n_distinct(Study_ID),
-            origin = if (n_distinct(origin) == 1) first(origin) else "Mixed", .groups = "drop") |>
-  mutate(origin = factor(origin, c("Native", "Domestic", "Mixed"),
-                         c("Native", "Domestic", "Native and domestic / mixed")))
+  summarise(origin = if (n_distinct(origin) == 1) first(origin) else "Mixed", .groups = "drop") |>
+  mutate(origin = factor(origin, ORIGIN_LEVELS))
 PROJ <- "+proj=robin"
 world <- st_as_sf(maps::map("world", plot = FALSE, fill = TRUE, wrap = c(-180, 180))) |>
   filter(ID != "Antarctica") |> st_make_valid() |>
   st_wrap_dateline(options = c("WRAPDATELINE=YES", "DATELINEOFFSET=180")) |> st_transform(PROJ)
 pts_sf <- st_as_sf(map_pts, coords = c("query_lon", "query_lat"), crs = 4326) |> st_transform(PROJ) |>
-  arrange(desc(k))
-fig1 <- ggplot() +
-  geom_sf(data = world, fill = "grey88", colour = NA) +
-  geom_sf(data = pts_sf, aes(size = k, fill = origin), shape = 21, colour = "black", stroke = 0.3, alpha = 0.85) +
-  scale_fill_manual(values = setNames(unname(ORIGIN_COL), levels(map_pts$origin)), name = "Grazers excluded") +
-  scale_size_area(max_size = 6, breaks = c(5, 20, 50, 100), name = "Effect sizes") +
+  arrange(origin == "Native")      # Native (most common) drawn last, on top
+p_map <- ggplot() +
+  geom_sf(data = world, fill = "grey88", colour = "white", linewidth = 0.12) +
+  geom_sf(data = pts_sf, aes(fill = origin), shape = 21, size = 1.8, colour = "black", stroke = 0.3,
+          alpha = 0.85) +
+  scale_fill_manual(values = ORIGIN_FIG1_COL, drop = FALSE, guide = "none") +   # legend from bar panel
   coord_sf(crs = PROJ, expand = FALSE, datum = NA) +
-  guides(fill = guide_legend(override.aes = list(size = 2.5), order = 1)) +
-  theme_void(base_size = 7, base_family = FONT) +
-  theme(legend.position = "bottom", legend.box = "horizontal", legend.title = element_text(size = 6.5),
-        legend.text = element_text(size = 6), plot.margin = margin(2, 2, 2, 2, "mm"))
-save_fig(fig1, "Fig1_study_sites", h = 105)
+  theme_void(base_size = 7, base_family = FONT) + theme(plot.margin = margin(0, 0, 0, 0))
+
+# number of studies per continent, split by the origin of the grazers excluded in that study
+cont <- es_o |> group_by(Continent, Study_ID) |>
+  summarise(origin = combine_origin(origin2), .groups = "drop") |>
+  count(Continent, origin, name = "n") |>
+  mutate(origin = factor(origin, ORIGIN_LEVELS))
+cont_tot <- cont |> group_by(Continent) |> summarise(n = sum(n), .groups = "drop") |> arrange(desc(n))
+cont <- cont |> mutate(Continent = factor(Continent, rev(cont_tot$Continent)))
+cont_tot <- cont_tot |> mutate(Continent = factor(Continent, levels(cont$Continent)))
+p_cont <- ggplot(cont, aes(n, Continent)) +
+  geom_col(aes(fill = origin), width = 0.7, colour = "white", linewidth = 0.2,
+           position = position_stack(reverse = TRUE)) +
+  geom_text(data = cont_tot, aes(label = n), hjust = -0.3, size = 2, family = FONT, colour = "grey20") +
+  scale_fill_manual(values = ORIGIN_FIG1_COL, drop = FALSE, name = "Grazers excluded") +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.15))) +
+  labs(x = "Number of studies", y = NULL) +
+  theme_pub() + theme(axis.line.y = element_blank(), axis.ticks.y = element_blank(),
+                      plot.margin = margin(2, 2, 2, 2, "mm"))
+
+fig1 <- (p_map + p_cont) + plot_layout(widths = c(3.9, 1), guides = "collect") &
+  theme(legend.position = "bottom", legend.title = element_text(size = 6.5),
+        legend.text = element_text(size = 6))
+save_fig(fig1, "Fig1_study_sites", h = 76)
 
 # ------------------------------------------------------------------ Figure 2: overall + grazer origin
 ov <- est_of("model_estimates.csv", "Overall", "") |> mutate(level = response)
@@ -229,6 +266,37 @@ p_t <- ggplot() +
   labs(x = "Years since grazer exclusion (log scale)", y = "Effect size (lnRR)") + theme_pub()
 save_fig(p_t, "Fig5_time_since_exclusion", h = 65)
 
+# ------------------------------------------------------------------ Figure S3: abundance vs time since exclusion, by stratum
+# one panel per stratum (a-c), shared y-axis; fits from the Stratum x time model (R/06)
+STRATA <- levels(es$Stratum)
+tsf <- read.csv(paste0(TAB, "time_by_stratum_fit.csv")) |> filter(response == "Abundance")
+tse <- read.csv(paste0(TAB, "time_by_stratum_estimates.csv")) |> filter(grepl("slope", parameter), response == "Abundance")
+tsp <- es |> filter(Response_group == "Abundance", !is.na(Years_since_exclusion), !is.na(Stratum)) |>
+  transmute(Stratum = as.character(Stratum), log_years = log(Years_since_exclusion + 1), yi, vi)
+tse$lab <- sprintf("slope = %.2f, P %s\n%d (%d)", tse$estimate, fmt_p(tse$p), tse$k, tse$n_studies)
+ts_ylim <- range(c(tsp$yi, tsf$ci_lb, tsf$ci_ub)) * c(1, 1.15)
+ts_panel <- function(s, first) {
+  ggplot() +
+    geom_hline(yintercept = 0, linetype = "dashed", linewidth = 0.3, colour = "grey45") +
+    geom_point(data = filter(tsp, Stratum == s), aes(log_years, yi, size = 1 / sqrt(vi)),
+               colour = RESP_COL[["Abundance"]], alpha = 0.3, stroke = 0) +
+    geom_ribbon(data = filter(tsf, Stratum == s), aes(log_years, ymin = ci_lb, ymax = ci_ub),
+                fill = RESP_COL[["Abundance"]], alpha = 0.2) +
+    geom_line(data = filter(tsf, Stratum == s), aes(log_years, pred), colour = RESP_COL[["Abundance"]], linewidth = 0.7) +
+    geom_label(data = filter(tse, Stratum == s), aes(x = Inf, y = Inf, label = lab), hjust = 1, vjust = 1, size = 1.9,
+               family = FONT, colour = "grey20", lineheight = 0.95, fill = "white", label.size = 0,
+               label.padding = unit(0.5, "mm")) +
+    scale_x_continuous(breaks = log(yrs + 1), labels = yrs, limits = c(0, log(55))) +
+    scale_y_continuous(limits = ts_ylim) +
+    scale_size_continuous(range = c(0.4, 2.8), limits = range(1 / sqrt(tsp$vi)), guide = "none") +
+    labs(title = s, x = if (s == STRATA[2]) "Years since grazer exclusion (log scale)" else NULL,
+         y = if (first) "Effect size on abundance (lnRR)" else NULL) +
+    theme_pub() + theme(plot.title = element_text(face = "bold", size = 7, hjust = 0.5))
+}
+p_ts <- wrap_plots(lapply(seq_along(STRATA), function(i) ts_panel(STRATA[i], i == 1)), nrow = 1) +
+  plot_annotation(tag_levels = "a")
+save_fig(p_ts, "FigS3_time_by_stratum", h = 65)
+
 # ------------------------------------------------------------------ Figure 6: trophic level
 TROPH_LV <- c("Herbivore", "Pollinator", "Omnivore", "Predator", "Parasitoid", "Detritivore",
               "Bacterivore", "Fungivore", "Scavenger", "Algivore")
@@ -237,17 +305,46 @@ tr <- est_of("trophic_estimates.csv", "Trophic level", "Trophic_Level")
 p_tr <- orchard_panel(tr, pts_of(tr, "Trophic_Level", es_t), intersect(TROPH_LV, tr$level))
 save_fig(p_tr, "Fig6_trophic_level", h = 90)
 
-# ------------------------------------------------------------------ Figure 7: body size
+# ------------------------------------------------------------------ Figure 7: plant biomass link
+# one point per study (study-level mean lnRR); line = least-squares fit with 95% CI
+PL_SETS <- c("Overall", "Abundance", "Richness")
+PL_COL <- c(Overall = "grey30", RESP_COL[c("Abundance", "Richness")])
+pl_pts <- read.csv(paste0(TAB, "plant_link_points.csv")) |> mutate(set = factor(set, PL_SETS))
+pl_fit <- read.csv(paste0(TAB, "plant_link_fit.csv")) |> mutate(set = factor(set, PL_SETS))
+pl_lab <- read.csv(paste0(TAB, "plant_link_correlations.csv")) |>
+  left_join(read.csv(paste0(TAB, "plant_link_metaregression.csv")) |> select(set = response, slope = estimate, mr_p = p),
+            by = "set") |>
+  mutate(set = factor(set, PL_SETS),
+         lab = sprintf("r = %.2f, P %s, n = %d\nslope = %.2f, P %s", pearson_r, fmt_p(p), n_studies, slope, fmt_p(mr_p)))
+p_pl <- ggplot(pl_pts, aes(plant_lnRR, inv_lnRR)) +
+  geom_hline(yintercept = 0, linetype = "dashed", linewidth = 0.3, colour = "grey45") +
+  geom_vline(xintercept = 0, linetype = "dashed", linewidth = 0.3, colour = "grey45") +
+  geom_ribbon(data = pl_fit, aes(x = x, ymin = lb, ymax = ub, fill = set), inherit.aes = FALSE, alpha = 0.15) +
+  geom_line(data = pl_fit, aes(x = x, y = pred, colour = set), linewidth = 0.6) +
+  geom_point(aes(size = 1 / sqrt(inv_vi), fill = set), shape = 21, colour = "black", stroke = 0.3, alpha = 0.8) +
+  geom_label(data = pl_lab, aes(x = Inf, y = Inf, label = lab), hjust = 1, vjust = 1, size = 1.9,
+             family = FONT, colour = "grey20", lineheight = 0.95, fill = "white", label.size = 0,
+             label.padding = unit(0.6, "mm")) +
+  facet_grid(. ~ set, labeller = as_labeller(c(Overall = "Overall (abundance + richness)",
+                                               Abundance = "Abundance", Richness = "Richness"))) +
+  scale_colour_manual(values = PL_COL, guide = "none") + scale_fill_manual(values = PL_COL, guide = "none") +
+  scale_size_continuous(range = c(0.8, 3.2), guide = "none") +
+  scale_y_continuous(expand = expansion(mult = c(0.05, 0.3))) +
+  labs(x = "Plant above-ground biomass effect (lnRR, exclosure / grazed)",
+       y = "Invertebrate effect (lnRR)") + theme_pub()
+save_fig(p_pl, "Fig7_plant_biomass", h = 70)
+
+# ------------------------------------------------------------------ Figure S4: body size
 # (a) all strata; (b) soil & litter fauna only, so macrofauna are compared with
-# micro- and mesofauna from the same strata (R/06_body_size.R)
+# micro- and mesofauna from the same strata (R/07_body_size.R)
 es_b <- es |> classify_body_size() |> filter(Body_size %in% BODY_SIZE_LV)
 bs <- est_of("body_size_estimates.csv", "Body size", "Body_size") |> filter(!grepl(" - ", term))
 p_bs <- orchard_panel(bs, pts_of(bs, "Body_size", es_b), intersect(BODY_SIZE_LV, bs$level))
 bs_soil <- est_of("body_size_estimates.csv", "Body size (soil & litter only)", "Body_size") |> filter(!grepl(" - ", term))
 es_bs <- es_b |> filter(Stratum %in% c("Ground & litter-dwelling", "Below-ground"))
 p_bs_soil <- orchard_panel(bs_soil, pts_of(bs_soil, "Body_size", es_bs), intersect(BODY_SIZE_LV, bs_soil$level))
-fig7 <- (p_bs / p_bs_soil) + plot_annotation(tag_levels = "a")
-save_fig(fig7, "Fig7_body_size", h = 110)
+figS4 <- (p_bs / p_bs_soil) + plot_annotation(tag_levels = "a")
+save_fig(figS4, "FigS4_body_size", h = 110)
 
 # ------------------------------------------------------------------ Figure S1: biome
 bi <- read.csv(paste0(TAB, "biome_estimates.csv")) |> mutate(level = sub("^Biome", "", term))
