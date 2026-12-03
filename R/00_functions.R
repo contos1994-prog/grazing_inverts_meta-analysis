@@ -72,8 +72,12 @@ compute_lnrr <- function(d) {
   n_before <- nrow(d)
   d <- d |> filter(!is.na(n_g), !is.na(n_c), !is.na(sd_g), !is.na(sd_c), !is.na(Response_group))
   message(sprintf("Dropped %d rows with missing n, SE or response type", n_before - nrow(d)))
+  # correct = FALSE: plain lnRR = ln(m_c / m_g). metafor >= 5 otherwise applies the
+  # Lajeunesse (2015) bias correction to ROM by default, which changes every estimate
+  # and is unstable for rows with very small means and large SDs (e.g. #1687 rows
+  # 245-246 become lnRR -4.9 and -410 instead of +2.9 and +2.7)
   d <- escalc("ROM", m1i = m_c, sd1i = sd_c, n1i = n_c,
-                     m2i = m_g, sd2i = sd_g, n2i = n_g, data = d)
+                     m2i = m_g, sd2i = sd_g, n2i = n_g, data = d, correct = FALSE)
   d$es_id <- seq_len(nrow(d))
   d
 }
@@ -235,6 +239,23 @@ add_biome <- function(d, path = "data/study_biomes.csv") {
   bio <- read.csv(path) |>
     transmute(Study_ID, lat_key = round(Latitude_decimal, 5), lon_key = round(Longitude_decimal, 5),
               Biome = unname(BIOME_LABELS[BIOME_NAME]))
-  d |> mutate(lat_key = round(Latitude, 5), lon_key = round(Longitude, 5)) |>
+  # studies placed without data coordinates (none in the data, or listed in BAD_COORDS
+  # in scripts/01_extract_biomes.R) match on Study_ID alone
+  no_xy <- bio$Study_ID[is.na(bio$lat_key)]
+  d |> mutate(lat_key = ifelse(Study_ID %in% no_xy, NA, round(Latitude, 5)),
+              lon_key = ifelse(Study_ID %in% no_xy, NA, round(Longitude, 5))) |>
     left_join(bio, by = c("Study_ID", "lat_key", "lon_key")) |> select(-lat_key, -lon_key)
+}
+
+# ------------------------------------------------------------------ aridity
+# Global Aridity Index v3.1 (Zomer et al. 2022) per row, from data/study_aridity.csv
+# (scripts/02_extract_aridity.R), matched on Study_ID + coordinates. AI = annual
+# precipitation / reference ET0, so it INCREASES towards wetter sites. Rows without
+# coordinates, or with coordinates flagged as wrong, get NA.
+add_aridity <- function(d, path = "data/study_aridity.csv") {
+  ai <- read.csv(path) |>
+    transmute(Study_ID, lat_key = round(Latitude_decimal, 5), lon_key = round(Longitude_decimal, 5),
+              aridity_index, aridity_class)
+  d |> mutate(lat_key = round(Latitude, 5), lon_key = round(Longitude, 5)) |>
+    left_join(ai, by = c("Study_ID", "lat_key", "lon_key")) |> select(-lat_key, -lon_key)
 }

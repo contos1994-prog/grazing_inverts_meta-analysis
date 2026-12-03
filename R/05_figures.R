@@ -266,6 +266,31 @@ p_t <- ggplot() +
   labs(x = "Years since grazer exclusion (log scale)", y = "Effect size (lnRR)") + theme_pub()
 save_fig(p_t, "Fig5_time_since_exclusion", h = 65)
 
+# ------------------------------------------------------------------ Figure S5: aridity index
+# same layout as Fig 5; fits from the aridity meta-regression (R/08_aridity.R).
+# Aridity index = precipitation / PET, so it increases towards wetter sites.
+af <- read.csv(paste0(TAB, "aridity_fit.csv"))
+ae <- read.csv(paste0(TAB, "aridity_estimates.csv")) |> filter(term == "aridity_index")
+ap <- es |> add_aridity() |> filter(!is.na(aridity_index), !is.na(Response_group)) |>
+  transmute(response = Response_group, aridity_index, yi, vi)
+ae$lab <- sprintf("slope = %.2f, P %s\n%d (%d)", ae$estimate, fmt_p(ae$p), ae$k, ae$n_studies)
+af$response <- factor(af$response, RESP_GROUPS); ap$response <- factor(ap$response, RESP_GROUPS)
+ae$response <- factor(ae$response, RESP_GROUPS)
+p_ai <- ggplot() +
+  geom_hline(yintercept = 0, linetype = "dashed", linewidth = 0.3, colour = "grey45") +
+  geom_point(data = ap, aes(aridity_index, yi, size = 1 / sqrt(vi), colour = response), alpha = 0.3, stroke = 0) +
+  geom_ribbon(data = af, aes(aridity_index, ymin = ci_lb, ymax = ci_ub, fill = response), alpha = 0.2) +
+  geom_line(data = af, aes(aridity_index, pred, colour = response), linewidth = 0.7) +
+  geom_label(data = ae, aes(x = Inf, y = Inf, label = lab), hjust = 1, vjust = 1, size = 1.9,
+             family = FONT, colour = "grey20", lineheight = 0.95, fill = "white", label.size = 0,
+             label.padding = unit(0.5, "mm")) +
+  facet_wrap(~ response, scales = "free_y") +
+  scale_y_continuous(expand = expansion(mult = c(0.05, 0.2))) +
+  scale_size_continuous(range = c(0.4, 2.8), guide = "none") +
+  scale_colour_manual(values = RESP_COL, guide = "none") + scale_fill_manual(values = RESP_COL, guide = "none") +
+  labs(x = "Aridity index (precipitation / PET; higher = wetter)", y = "Effect size (lnRR)") + theme_pub()
+save_fig(p_ai, "FigS5_aridity", h = 65)
+
 # ------------------------------------------------------------------ Figure S3: abundance vs time since exclusion, by stratum
 # one panel per stratum (a-c), shared y-axis; fits from the Stratum x time model (R/06)
 STRATA <- levels(es$Stratum)
