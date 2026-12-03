@@ -1,0 +1,4 @@
+"analysis","response","test","F","df1","df2","p","robust_F","robust_p","R2_het_pct","R2_marginal_pct"
+"Aridity index","Abundance","slope",0.119,1,65,0.732,0.157,0.724,0,0.1
+"Aridity index","Richness","slope",0.412,1,32,0.525,1.084,0.425,0,0.9
+"Aridity index","Diversity","slope",0.062,1,14,0.807,0.056,0.82,0,0.4

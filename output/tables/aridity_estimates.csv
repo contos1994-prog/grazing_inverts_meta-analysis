@@ -1,0 +1,7 @@
+"analysis","response","term","estimate","ci_lb","ci_ub","p","robust_ci_lb","robust_ci_ub","robust_p","pct_change","pct_ci_lb","pct_ci_ub","k","n_studies","n_locations"
+"Aridity index","Abundance","intrcpt",0.11,-0.098,0.318,0.292,-0.12,0.34,0.311,11.6,-9.3,37.4,416,67,43
+"Aridity index","Abundance","aridity_index",0.027,-0.132,0.187,0.732,-0.222,0.277,0.724,2.8,-12.3,20.5,416,67,43
+"Aridity index","Richness","intrcpt",0.27,0.021,0.519,0.0346,0.006,0.534,0.0455,31,2.1,68.1,114,34,30
+"Aridity index","Richness","aridity_index",-0.048,-0.199,0.104,0.525,-0.289,0.193,0.425,-4.7,-18.1,10.9,114,34,30
+"Aridity index","Diversity","intrcpt",0.176,-0.533,0.885,0.601,-0.837,1.188,0.696,19.2,-41.3,142.3,45,16,15
+"Aridity index","Diversity","aridity_index",-0.101,-0.966,0.765,0.807,-1.097,0.895,0.82,-9.6,-62,114.9,45,16,15

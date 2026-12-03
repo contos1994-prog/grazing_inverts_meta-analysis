@@ -1,0 +1,4 @@
+"response","k","n_studies","n_locations","n_aridity_values","k_dropped_no_aridity","aridity_min","aridity_median","aridity_max","studies_arid_semiarid","studies_dry_subhumid","studies_humid"
+"Abundance",416,67,43,56,1,0.1669,1.0453,4.5518,17,9,41
+"Richness",114,34,30,31,1,0.1669,0.9975,5.813,10,3,21
+"Diversity",45,16,15,16,1,0.2427,0.6732,1.4223,6,1,9

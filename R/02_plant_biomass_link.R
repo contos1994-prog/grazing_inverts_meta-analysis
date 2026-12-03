@@ -39,7 +39,8 @@ n0 <- nrow(ef)
 ef <- ef |> filter(!is.na(n_g), !is.na(n_c), !is.na(se_g), !is.na(se_c), !is.na(variation), m_g > 0, m_c > 0) |>
   mutate(sd_g = se_to_sd(se_g, n_g, variation), sd_c = se_to_sd(se_c, n_c, variation))
 message(sprintf("Plant biomass: %d of %d rows usable (%d studies)", nrow(ef), n0, n_distinct(ef$Study_ID)))
-ef <- escalc("ROM", m1i = m_c, sd1i = sd_c, n1i = n_c, m2i = m_g, sd2i = sd_g, n2i = n_g, data = ef)
+ef <- escalc("ROM", m1i = m_c, sd1i = sd_c, n1i = n_c, m2i = m_g, sd2i = sd_g, n2i = n_g, data = ef,
+              correct = FALSE)   # plain ln(m_c / m_g); see compute_lnrr()
 write.csv(ef, "output/tables/effect_sizes_plant_biomass.csv", row.names = FALSE)
 
 pa <- aggregate(ef, cluster = Study_ID, struct = "CS", rho = RHO)
