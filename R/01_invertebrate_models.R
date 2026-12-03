@@ -14,7 +14,7 @@ dir.create("output/figures", recursive = TRUE, showWarnings = FALSE)
 es <- load_inverts() |> compute_lnrr()
 write.csv(es, "output/tables/effect_sizes_invertebrates.csv", row.names = FALSE)
 
-all_est <- list(); het <- list(); tests <- list(); time_fits <- list()
+all_est <- list(); het <- list(); tests <- list(); time_fits <- list(); mass_fits <- list()
 
 record_test <- function(m, mr, analysis, response, what, r2 = NA) {
   tests[[length(tests) + 1]] <<- data.frame(
@@ -66,6 +66,14 @@ for (rg in RESP_GROUPS) {
   all_est[[length(all_est) + 1]] <- tidy_fit(mt, mtr, ds, "Grazer size trend (per class step)", rg)
   record_test(mt, mtr, "Grazer size trend (per class step)", rg, "linear trend", het_explained(mt, ds))
 
+  # ---- H3b: body mass of the heaviest grazer excluded, log10(kg) (continuous)
+  dm <- d |> filter(!is.na(Max_body_mass_kg)) |> mutate(log_mass = log10(Max_body_mass_kg))
+  mm <- fit_mlma(dm, ~ log_mass); mmr <- robustify(mm, dm)
+  all_est[[length(all_est) + 1]] <- tidy_fit(mm, mmr, dm, "Grazer body mass (log10 kg)", rg)
+  record_test(mm, mmr, "Grazer body mass (log10 kg)", rg, "slope", het_explained(mm, dm))
+  xs <- seq(min(dm$log_mass), max(dm$log_mass), length.out = 100); pm <- predict(mm, newmods = xs)
+  mass_fits[[rg]] <- data.frame(response = rg, log_mass = xs, pred = pm$pred, ci_lb = pm$ci.lb, ci_ub = pm$ci.ub)
+
   # ---- H4: native vs domestic grazers
   dn <- d |> filter(Herbivore_origin %in% c("Native", "Domestic")) |>
     mutate(Herbivore_origin = factor(Herbivore_origin, levels = c("Native", "Domestic")))
@@ -103,5 +111,6 @@ write.csv(est_tab, "output/tables/model_estimates.csv", row.names = FALSE)
 write.csv(bind_rows(tests), "output/tables/moderator_tests.csv", row.names = FALSE)
 write.csv(bind_rows(het), "output/tables/heterogeneity_overall.csv", row.names = FALSE)
 write.csv(bind_rows(time_fits), "output/tables/time_since_exclusion_fit.csv", row.names = FALSE)
+write.csv(bind_rows(mass_fits), "output/tables/grazer_mass_fit.csv", row.names = FALSE)
 
 message("\nDone. Tables in output/tables; figures are drawn by R/05_figures.R.")

@@ -50,6 +50,7 @@ load_inverts <- function(path = DATA_FILE) {
     Stratum          = factor(raw$Stratum, levels = c("Above-ground", "Ground & litter-dwelling", "Below-ground")),
     Herbivore_origin = raw$Herbivore_origin,
     Max_size_class   = factor(raw$Max_size_class, levels = c("Small", "Medium", "Large", "Mega")),
+    Max_body_mass_kg = suppressWarnings(as.numeric(col_like(raw, "Max_Body_Mass"))),   # heaviest grazer excluded
     Response_group   = raw$Response_group,
     Design           = raw$Design,
     Years_since_exclusion = as.numeric(raw$Years_since_exclusion)
@@ -215,6 +216,53 @@ classify_body_size <- function(d) {
       TRUE ~ "unclassified"),
     Body_size_changed = !is.na(Size_class_orig_std) & !is.na(Body_size) & Body_size != Size_class_orig_std
   )
+}
+
+# ------------------------------------------------------------------ study descriptors
+# country (as entered) -> continent; Greenland is placed in North America
+CONTINENT_OF <- function(country) {
+  dplyr::case_when(
+    grepl("^(USA|United States|Mexico|Canada|Greenland)", country)                    ~ "North America",
+    grepl("^(Argentina|Brazil|Chile|Uruguay|Peru|Bolivia|Colombia|Ecuador)", country) ~ "South America",
+    grepl("^(Kenya|South Africa|Mozambique|Tanzania|Namibia|Botswana|Zimbabwe|Ethiopia|Uganda)", country) ~ "Africa",
+    grepl("^(China|India|Japan|Mongolia|Iran|Israel|Nepal|Pakistan|Kazakhstan)", country) ~ "Asia",
+    grepl("^(Australia|New Zealand)", country)                                         ~ "Oceania",
+    grepl("^(Switzerland|Netherlands|UK|Spain|Hungary|Romania|Germany|Finland|Finlad|Greece|Portugal|Sweden|Norway|France|Italy|Austria|Denmark|Ireland|Poland|Czech|Belgium|Estonia)",
+          country)                                                                     ~ "Europe",
+    TRUE ~ NA_character_)
+}
+
+# grazer origin per study (or site): Native, Non-native (domestic and/or invasive)
+# or Mixed (both, or a mixed assemblage). `o` is Herbivore_origin with Domestic
+# and Invasive already recoded to "Non-native".
+ORIGIN_LEVELS <- c("Native", "Non-native", "Mixed")
+combine_origin <- function(o) {
+  o <- unique(na.omit(o))
+  if (length(o) == 1 && o %in% c("Native", "Non-native")) o else "Mixed"
+}
+
+# broad taxonomic group sampled, from Order (as cleaned in v2), falling back on the
+# "Group" column and common name where no order is recorded
+TAXON_GROUP_LV <- c("Insects", "Arachnids", "Springtails", "Nematodes", "Annelids", "Molluscs",
+                    "Isopods", "Mixed taxa / whole community")
+classify_taxon_group <- function(d) {
+  ord <- trimws(d$Order); grp <- tolower(trimws(d$Taxon_group))
+  insect_orders <- c("Coleoptera", "Hemiptera", "Orthoptera", "Hymenoptera", "Diptera", "Lepidoptera",
+                     "Isoptera", "Lepidoptera; Hymenoptera (Symphyta)")
+  d |> mutate(Taxon_class = case_when(
+    ord %in% insect_orders ~ "Insects",
+    ord %in% c("Araneae", "Acari", "Mesostigmata", "Sarcoptiformes", "Trombidiformes") ~ "Arachnids",
+    ord %in% c("Collembola", "Entomobryomorpha", "Poduromorpha", "Symphypleona") ~ "Springtails",
+    ord %in% "Nematoda" ~ "Nematodes",
+    ord %in% c("Crassiclitellata", "Enchytraeida") ~ "Annelids",
+    ord %in% c("Gastropoda", "Stylommatophora") ~ "Molluscs",
+    ord %in% "Isopoda" ~ "Isopods",
+    ord %in% "Multiple" & grp %in% c("insect", "insecta") ~ "Insects",
+    ord %in% "Multiple" ~ "Mixed taxa / whole community",
+    grp %in% c("insect", "insecta") | grepl("insect|bristletail", tolower(Common_name)) ~ "Insects",
+    # arthropod / invertebrate totals and samples with no taxon recorded (suction,
+    # pitfall and soil-extraction totals)
+    TRUE ~ "Mixed taxa / whole community"))
 }
 
 # ------------------------------------------------------------------ biome

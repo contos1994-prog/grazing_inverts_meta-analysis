@@ -1,0 +1,7 @@
+"basis","n","min","q25","median","mean","q75","max","studies_with_time","studies_le5y","studies_ge10y","studies_multi_time"
+"Effect sizes (all responses)",544,0,3,4,10.3,14.75,54,69,NA,NA,NA
+"Effect sizes: Abundance",401,0,3,4,10.7,18,54,61,NA,NA,NA
+"Effect sizes: Richness",103,0,2,4,9.5,15,40,28,NA,NA,NA
+"Effect sizes: Diversity",40,0,3.75,5,8.6,9,27,15,NA,NA,NA
+"Studies: longest exclusion sampled",69,0,3,5,9.5,11,54,69,38,22,11
+"Studies: shortest exclusion sampled",69,0,3,4,8.6,10,54,69,NA,NA,NA
