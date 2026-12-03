@@ -43,12 +43,18 @@ MANUAL <- tribble(
   "#1503",   53.07,  -4.05,    "approximate: Llyn Llydaw, Snowdonia",
   "#2386",   37.1,   -3.0,     "approximate: SE Spain montane (Sierra Nevada assumed)")
 
+# coordinates in the data known to be wrong: ignored, so the MANUAL point (if any) is used
+BAD_COORDS <- c("#1609")   # Spain, but 32.31, 63.918 is in Afghanistan
+
 raw <- read_excel("MetaAnalysis_data_v2.xlsx", sheet = "Invertebrates", guess_max = 5000, .name_repair = "unique_quiet")
 sites <- tibble(Study_ID = trimws(raw$Study_ID),
                 Latitude_decimal = suppressWarnings(as.numeric(raw$Latitude_decimal)),
                 Longitude_decimal = suppressWarnings(as.numeric(raw$Longitude_decimal)),
                 Biomes_as_entered = raw$Biomes) |>
   filter(!is.na(Study_ID)) |>
+  mutate(bad = Study_ID %in% BAD_COORDS,
+         Latitude_decimal = ifelse(bad, NA_real_, Latitude_decimal),
+         Longitude_decimal = ifelse(bad, NA_real_, Longitude_decimal)) |> select(-bad) |>
   distinct(Study_ID, Latitude_decimal, Longitude_decimal, .keep_all = TRUE) |>
   left_join(MANUAL, by = "Study_ID") |>
   mutate(coord_source = ifelse(!is.na(Latitude_decimal), "data", ifelse(!is.na(lat), "manual", "none")),
