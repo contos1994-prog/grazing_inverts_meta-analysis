@@ -1,8 +1,8 @@
 # Grazer exclusion and invertebrates: meta-analysis
 
 Effects of excluding grazers on invertebrate abundance, richness and diversity,
-and whether these depend on stratum, grazer size, grazer origin (native vs
-domestic), time since exclusion, invertebrate trophic level, invertebrate body size and biome. Also tests whether
+and whether these depend on stratum, grazer size and body mass, grazer origin (native vs
+domestic), time since exclusion, invertebrate trophic level, invertebrate body size, biome and aridity. Also tests whether
 invertebrate responses track plant above-ground biomass responses in studies
 that measured both.
 
@@ -22,10 +22,12 @@ that measured both.
 | `R/04_biome.R` | Effect by biome |
 | `R/06_time_by_stratum.R` | Time since exclusion x stratum interaction: omnibus test, slope per stratum, pairwise slope contrasts |
 | `R/07_body_size.R` | Effect by invertebrate body size (micro- / meso- / macrofauna), with soil-only and original-coding checks |
+| `R/08_aridity.R` | Effect vs Global Aridity Index v3.1 (meta-regression) |
+| `R/09_study_summary.R` | Descriptive summary of the studies: continents and grazer origin, time since exclusion at sampling, strata, taxonomic groups and orders -> `study_summary_*.csv` |
 | `R/05_figures.R` | All publication figures (600 dpi PNG, 183 mm wide) from the model tables |
 | `docs/Methods_Results.docx` | Draft Methods and Results with tables and figures (`docs/build_methods_results.js` builds it) |
 | `output/tables/` | CSV outputs (effect sizes, estimates, moderator tests, heterogeneity) |
-| `output/figures/` | Fig1 site map; Fig2 overall + grazer origin; Fig3 heterogeneity (variance partition, prediction intervals, % explained by moderators); Fig4 stratum + grazer size; Fig5 time since exclusion; Fig6 trophic level; Fig7 plant biomass link; FigS1 biome; FigS2 funnel plots; FigS3 time since exclusion by stratum; FigS4 body size (all strata, and soil & litter only) |
+| `output/figures/` | Fig1 site map; Fig2 overall + grazer origin; Fig3 heterogeneity (variance partition, prediction intervals, % explained by moderators); Fig4 grazer size (size class + body mass of heaviest grazer); Fig5 stratum + time since exclusion; Fig6 trophic level; Fig7 plant biomass link; FigS1 abundance vs time since exclusion by stratum; FigS2 body size (all strata, and soil & litter only); FigS3 funnel plots; FigS4 biome; FigS5 aridity |
 
 Run from the repo root:
 
@@ -36,6 +38,8 @@ Rscript R/03_trophic_level.R         # ~30 s
 Rscript R/04_biome.R
 Rscript R/06_time_by_stratum.R       # ~10 s; run before R/05
 Rscript R/07_body_size.R             # ~1 min; run before R/05
+Rscript R/08_aridity.R               # run before R/05
+Rscript R/09_study_summary.R         # descriptive tables for Results 3.1
 Rscript R/05_figures.R               # needs patchwork, sf, maps, ragg
 ```
 
@@ -81,6 +85,7 @@ as a share of fixed + random variance).
 |---|---|
 | Stratum | Above-ground / Ground & litter-dwelling (soil/litter, ground-dwelling and the 3 mixed rows) / Below-ground |
 | Grazer size | Largest size class excluded (Small < Medium < Large < Mega); categorical + linear trend. "NR" rows excluded |
+| Grazer body mass | log10 body mass (kg) of the heaviest grazer excluded (`Max_Body_Mass_kg` column; HerbiTraits species means, approximate values for pika, prairie dog, rabbit, jackrabbit); continuous meta-regression. Rows with no named species excluded. Outputs: `Grazer body mass (log10 kg)` rows in `model_estimates.csv` / `moderator_tests.csv`, fitted line in `grazer_mass_fit.csv` |
 | Origin | Native vs Domestic, tested first; not significant for any response, so other moderators pool across origins. Mixed assemblages and invasive grazers excluded from this test |
 | Time since exclusion | ln(years + 1), where years = last sampling year - exclusion year, or the stated duration. Ranges use the midpoint; open-ended values (">40 years") use the bound. Every sampling year is kept as its own effect size |
 

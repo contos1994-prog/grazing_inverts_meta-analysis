@@ -1,4 +1,4 @@
-# Publication figures. Run after R/01-R/04:  Rscript R/05_figures.R
+# Publication figures. Run after R/01-R/04, R/06-R/08:  Rscript R/05_figures.R
 #
 # Reads the model tables in output/tables and the effect sizes, and writes each
 # figure as a 600 dpi PNG to output/figures. Sized for a
@@ -97,24 +97,7 @@ orchard_panel <- function(est, pts, levels, col_by = "response", cols = RESP_COL
 # Grazer origin is grouped as Native vs Non-native (domestic and invasive grazers);
 # a study / site excluding both, or coded "Mixed", is "Mixed".
 sites <- read.csv("data/study_biomes.csv")
-ORIGIN_LEVELS <- c("Native", "Non-native", "Mixed")
 ORIGIN_FIG1_COL <- setNames(unname(ORIGIN_COL), ORIGIN_LEVELS)
-combine_origin <- function(o) {
-  o <- unique(na.omit(o))
-  if (length(o) == 1 && o %in% c("Native", "Non-native")) o else "Mixed"
-}
-# country (as entered) -> continent; Greenland is placed in North America
-CONTINENT_OF <- function(country) {
-  dplyr::case_when(
-    grepl("^(USA|United States|Mexico|Canada|Greenland)", country)                    ~ "North America",
-    grepl("^(Argentina|Brazil|Chile|Uruguay|Peru|Bolivia|Colombia|Ecuador)", country) ~ "South America",
-    grepl("^(Kenya|South Africa|Mozambique|Tanzania|Namibia|Botswana|Zimbabwe|Ethiopia|Uganda)", country) ~ "Africa",
-    grepl("^(China|India|Japan|Mongolia|Iran|Israel|Nepal|Pakistan|Kazakhstan)", country) ~ "Asia",
-    grepl("^(Australia|New Zealand)", country)                                         ~ "Oceania",
-    grepl("^(Switzerland|Netherlands|UK|Spain|Hungary|Romania|Germany|Finland|Finlad|Greece|Portugal|Sweden|Norway|France|Italy|Austria|Denmark|Ireland|Poland|Czech|Belgium|Estonia)",
-          country)                                                                     ~ "Europe",
-    TRUE ~ NA_character_)
-}
 es_o <- es |> mutate(lat_key = round(Latitude, 5), lon_key = round(Longitude, 5),
                      origin2 = dplyr::recode(Herbivore_origin, Domestic = "Non-native", Invasive = "Non-native"),
                      Continent = CONTINENT_OF(Country))
@@ -221,7 +204,8 @@ p_pi <- ggplot(pi_df, aes(y = response)) +
 
 # (c) heterogeneity explained by each moderator
 MODS <- c("Herbivore origin" = "Grazer origin", "Stratum" = "Stratum",
-          "Grazer size (largest class excluded)" = "Grazer size",
+          "Grazer size (largest class excluded)" = "Grazer size class",
+          "Grazer body mass (log10 kg)" = "Grazer body mass",
           "Time since exclusion (ln years+1)" = "Time since exclusion",
           "Trophic level" = "Trophic group", "Biome" = "Biome")
 r2 <- bind_rows(read.csv(paste0(TAB, "moderator_tests.csv")), read.csv(paste0(TAB, "trophic_tests.csv")),
@@ -239,32 +223,62 @@ p_r2 <- ggplot(r2, aes(R2_het_pct, moderator)) +
 fig3 <- (p_part + p_pi) / p_r2 + plot_layout(heights = c(1, 1.3)) + plot_annotation(tag_levels = "a")
 save_fig(fig3, "Fig3_heterogeneity", h = 120)
 
-# ------------------------------------------------------------------ Figure 4: stratum + grazer size
-st <- est_of("model_estimates.csv", "Stratum", "Stratum")
-p_st <- orchard_panel(st, pts_of(st, "Stratum"), c("Above-ground", "Ground & litter-dwelling", "Below-ground"))
+# ------------------------------------------------------------------ Figure 4: grazer size
+# (a) largest size class excluded; (b) body mass of the heaviest grazer excluded (log10 kg)
 SIZE_LV <- c("Small", "Medium", "Large", "Mega")
 sz <- est_of("model_estimates.csv", "Grazer size (largest class excluded)", "Max_size_class")
 p_sz <- orchard_panel(sz, pts_of(sz, "Max_size_class"), SIZE_LV)
-fig3 <- (p_st / p_sz) + plot_layout(heights = c(1, 1.15)) + plot_annotation(tag_levels = "a")
-save_fig(fig3, "Fig4_stratum_grazer_size", h = 135)
+mf <- read.csv(paste0(TAB, "grazer_mass_fit.csv"))
+me <- read.csv(paste0(TAB, "model_estimates.csv")) |> filter(analysis == "Grazer body mass (log10 kg)", term == "log_mass")
+mp <- es |> filter(!is.na(Max_body_mass_kg), !is.na(Response_group)) |>
+  transmute(response = Response_group, log_mass = log10(Max_body_mass_kg), yi, vi)
+me$lab <- sprintf("slope = %.2f, P %s\n%d (%d)", me$estimate, fmt_p(me$p), me$k, me$n_studies)
+for (v in c("mf", "me", "mp")) assign(v, mutate(get(v), response = factor(response, RESP_GROUPS)))
+mass_br <- c(0.1, 1, 10, 100, 1000, 5000)
+p_mass <- ggplot() +
+  geom_hline(yintercept = 0, linetype = "dashed", linewidth = 0.3, colour = "grey45") +
+  geom_point(data = mp, aes(log_mass, yi, size = 1 / sqrt(vi), colour = response), alpha = 0.3, stroke = 0,
+             position = position_jitter(width = 0.03, height = 0)) +
+  geom_ribbon(data = mf, aes(log_mass, ymin = ci_lb, ymax = ci_ub, fill = response), alpha = 0.2) +
+  geom_line(data = mf, aes(log_mass, pred, colour = response), linewidth = 0.7) +
+  geom_label(data = me, aes(x = Inf, y = Inf, label = lab), hjust = 1, vjust = 1, size = 1.9,
+             family = FONT, colour = "grey20", lineheight = 0.95, fill = "white", label.size = 0,
+             label.padding = unit(0.5, "mm")) +
+  facet_wrap(~ response, scales = "free_y") +
+  scale_x_continuous(breaks = log10(mass_br), labels = format(mass_br, drop0trailing = TRUE, trim = TRUE, scientific = FALSE)) +
+  scale_y_continuous(expand = expansion(mult = c(0.05, 0.2))) +
+  scale_size_continuous(range = c(0.4, 2.8), guide = "none") +
+  scale_colour_manual(values = RESP_COL, guide = "none") + scale_fill_manual(values = RESP_COL, guide = "none") +
+  labs(x = "Body mass of heaviest grazer excluded (kg, log scale)", y = "Effect size (lnRR)") + theme_pub()
+fig4 <- (p_sz / p_mass) + plot_layout(heights = c(1.15, 1)) + plot_annotation(tag_levels = "a")
+save_fig(fig4, "Fig4_grazer_size", h = 130)
 
-# ------------------------------------------------------------------ Figure 5: time since exclusion
+# ------------------------------------------------------------------ Figure 5: stratum + time since exclusion
+st <- est_of("model_estimates.csv", "Stratum", "Stratum")
+p_st <- orchard_panel(st, pts_of(st, "Stratum"), c("Above-ground", "Ground & litter-dwelling", "Below-ground"))
 tf <- read.csv(paste0(TAB, "time_since_exclusion_fit.csv"))
 tp <- es |> filter(!is.na(Years_since_exclusion), !is.na(Response_group)) |>
   transmute(response = Response_group, log_years = log(Years_since_exclusion + 1), yi, vi)
-tf$response <- factor(tf$response, RESP_GROUPS); tp$response <- factor(tp$response, RESP_GROUPS)
+te <- read.csv(paste0(TAB, "model_estimates.csv")) |> filter(analysis == "Time since exclusion (ln years+1)", term == "log_years")
+te$lab <- sprintf("slope = %.2f, P %s\n%d (%d)", te$estimate, fmt_p(te$p), te$k, te$n_studies)
+for (v in c("tf", "tp", "te")) assign(v, mutate(get(v), response = factor(response, RESP_GROUPS)))
 yrs <- c(0, 1, 5, 10, 25, 50, 100)
 p_t <- ggplot() +
   geom_hline(yintercept = 0, linetype = "dashed", linewidth = 0.3, colour = "grey45") +
   geom_point(data = tp, aes(log_years, yi, size = 1 / sqrt(vi), colour = response), alpha = 0.3, stroke = 0) +
   geom_ribbon(data = tf, aes(log_years, ymin = ci_lb, ymax = ci_ub, fill = response), alpha = 0.2) +
   geom_line(data = tf, aes(log_years, pred, colour = response), linewidth = 0.7) +
+  geom_label(data = te, aes(x = Inf, y = Inf, label = lab), hjust = 1, vjust = 1, size = 1.9,
+             family = FONT, colour = "grey20", lineheight = 0.95, fill = "white", label.size = 0,
+             label.padding = unit(0.5, "mm")) +
   facet_wrap(~ response, scales = "free_y") +
   scale_x_continuous(breaks = log(yrs + 1), labels = yrs) +
+  scale_y_continuous(expand = expansion(mult = c(0.05, 0.2))) +
   scale_size_continuous(range = c(0.4, 2.8), guide = "none") +
   scale_colour_manual(values = RESP_COL, guide = "none") + scale_fill_manual(values = RESP_COL, guide = "none") +
   labs(x = "Years since grazer exclusion (log scale)", y = "Effect size (lnRR)") + theme_pub()
-save_fig(p_t, "Fig5_time_since_exclusion", h = 65)
+fig5 <- (p_st / p_t) + plot_layout(heights = c(1, 1)) + plot_annotation(tag_levels = "a")
+save_fig(fig5, "Fig5_stratum_time", h = 130)
 
 # ------------------------------------------------------------------ Figure S5: aridity index
 # same layout as Fig 5; fits from the aridity meta-regression (R/08_aridity.R).
@@ -291,7 +305,7 @@ p_ai <- ggplot() +
   labs(x = "Aridity index (precipitation / PET; higher = wetter)", y = "Effect size (lnRR)") + theme_pub()
 save_fig(p_ai, "FigS5_aridity", h = 65)
 
-# ------------------------------------------------------------------ Figure S3: abundance vs time since exclusion, by stratum
+# ------------------------------------------------------------------ Figure S1: abundance vs time since exclusion, by stratum
 # one panel per stratum (a-c), shared y-axis; fits from the Stratum x time model (R/06)
 STRATA <- levels(es$Stratum)
 tsf <- read.csv(paste0(TAB, "time_by_stratum_fit.csv")) |> filter(response == "Abundance")
@@ -320,7 +334,7 @@ ts_panel <- function(s, first) {
 }
 p_ts <- wrap_plots(lapply(seq_along(STRATA), function(i) ts_panel(STRATA[i], i == 1)), nrow = 1) +
   plot_annotation(tag_levels = "a")
-save_fig(p_ts, "FigS3_time_by_stratum", h = 65)
+save_fig(p_ts, "FigS1_time_by_stratum", h = 65)
 
 # ------------------------------------------------------------------ Figure 6: trophic level
 TROPH_LV <- c("Herbivore", "Pollinator", "Omnivore", "Predator", "Parasitoid", "Detritivore",
@@ -359,7 +373,7 @@ p_pl <- ggplot(pl_pts, aes(plant_lnRR, inv_lnRR)) +
        y = "Invertebrate effect (lnRR)") + theme_pub()
 save_fig(p_pl, "Fig7_plant_biomass", h = 70)
 
-# ------------------------------------------------------------------ Figure S4: body size
+# ------------------------------------------------------------------ Figure S2: body size
 # (a) all strata; (b) soil & litter fauna only, so macrofauna are compared with
 # micro- and mesofauna from the same strata (R/07_body_size.R)
 es_b <- es |> classify_body_size() |> filter(Body_size %in% BODY_SIZE_LV)
@@ -369,14 +383,14 @@ bs_soil <- est_of("body_size_estimates.csv", "Body size (soil & litter only)", "
 es_bs <- es_b |> filter(Stratum %in% c("Ground & litter-dwelling", "Below-ground"))
 p_bs_soil <- orchard_panel(bs_soil, pts_of(bs_soil, "Body_size", es_bs), intersect(BODY_SIZE_LV, bs_soil$level))
 figS4 <- (p_bs / p_bs_soil) + plot_annotation(tag_levels = "a")
-save_fig(figS4, "FigS4_body_size", h = 110)
+save_fig(figS4, "FigS2_body_size", h = 110)
 
-# ------------------------------------------------------------------ Figure S1: biome
+# ------------------------------------------------------------------ Figure S4: biome
 bi <- read.csv(paste0(TAB, "biome_estimates.csv")) |> mutate(level = sub("^Biome", "", term))
 p_bi <- orchard_panel(bi, pts_of(bi, "Biome"), sort(unique(bi$level)))
-save_fig(p_bi, "FigS1_biome", h = 95)
+save_fig(p_bi, "FigS4_biome", h = 95)
 
-# ------------------------------------------------------------------ Figure S2: funnel plots
+# ------------------------------------------------------------------ Figure S3: funnel plots
 # precision (1/SE) on the y-axis; shaded region = overall estimate +/- 1.96 SE
 ov_est <- setNames(ov$estimate, ov$response)
 fp <- es |> filter(!is.na(Response_group)) |> mutate(response = factor(Response_group, RESP_GROUPS), prec = 1 / sqrt(vi))
@@ -396,6 +410,6 @@ figS2 <- ggplot() +
   facet_wrap(~ response, scales = "free") + scale_y_log10(labels = function(x) format(x, drop0trailing = TRUE, trim = TRUE, scientific = FALSE)) +
   scale_colour_manual(values = RESP_COL, guide = "none") +
   labs(x = X_LNRR, y = "Precision (1/SE, log scale)") + theme_pub()
-save_fig(figS2, "FigS2_funnel", h = 65)
+save_fig(figS2, "FigS3_funnel", h = 65)
 
 message("\nDone.")
